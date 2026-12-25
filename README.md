@@ -7,6 +7,7 @@ stopkg -get                show what is available
 stopkg -get xorg stord     download packages (stopkg -get editors/ takes a whole folder)
 stopkg -ins                install what was downloaded
 stopkg -up                 download newer versions of what is installed, the system included
+stopkg -up -ins            the same, and install them right away (stor 1.5 and later)
 ```
 
 stopkg installs only what you ask for. If a package needs another one, it tells you which.
@@ -22,6 +23,7 @@ stopkg installs only what you ask for. If a package needs another one, it tells 
 | editors | vim | text editor | Vim licence | https://github.com/vim/vim |
 | misc | fastfetch | system information | MIT | https://github.com/fastfetch-cli/fastfetch |
 | misc | storcord | an unofficial Discord client for the desktop (text chat, pictures, files; no voice); needs xorg. Not made or endorsed by Discord, whose rules do not allow unofficial clients | emoji: Twemoji, CC-BY 4.0; Noto Sans: OFL; BearSSL: MIT | `source/ports.zip`, https://bearssl.org |
+| misc | chromium | the Chromium web browser, 217 MB to download and 480 MB installed; needs xorg and stor 1.5. The ready-made build of Alpine Linux v3.25, unchanged; not made or endorsed by Google or Alpine. It runs without Chromium's sandbox, which needs kernel features stor does not have | BSD-3-Clause; its libraries: see `share/licenses/chromium/README` in the package | https://www.chromium.org, https://gitlab.alpinelinux.org/alpine/aports |
 | net | rsync | file copying | GPL-3.0-or-later | https://rsync.samba.org |
 | system | hwlist | lists the hardware of the computer, and saves it and the logs to the shared files (`hwlist -save`); works on stor 1.2 and later | names: PCI and USB ID lists, BSD-3-Clause | `source/ports.zip` |
 | system | btop | resource monitor | Apache-2.0 | https://github.com/aristocratos/btop |
@@ -30,6 +32,7 @@ stopkg installs only what you ask for. If a package needs another one, it tells 
 `kernel` and `base` always have the same version and are installed together. Start the desktop with `startx`.
 
 `list` has the SHA-256 sums of all packages and is signed (`list.sig`, ECDSA P-256); stopkg refuses anything that does not match.
+Packages larger than 9.5 MB are stored in pieces (`.spk.01`, `.spk.02` ...), which stopkg puts together again.
 `source/` has the full source code of the GPL programs, and `ports.zip` with the build scripts and the changes made for stor.
 htop, nano and vim include ncurses (MIT style licence), all programs musl libc (MIT).
 

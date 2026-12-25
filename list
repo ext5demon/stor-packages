@@ -1,11 +1,12 @@
-stor-packages 2 1798235638
-base|base|1.4|246560|460800|a7eedfd94d6e36a076292b181e645fff7f12b8529e6e2f72f21abd65846fcca0|kernel=1.4|init, shell, file server and stopkg
-base|kernel|1.4|211854|450560|42c6e2601d2fd3ce51e2a74c4f8a7f001c6b7a3fb024b7aa97712de7bd17227d|base=1.4|the stor kernel
+stor-packages 2 1798239181
+base|base|1.5|248710|460800|13809a0adc8e2cfbf0e96d472b8de1549a68c175ecdafd28f20ecfef7ad8b89f|kernel=1.5|init, shell, file server and stopkg
+base|kernel|1.5|234440|481280|b8b1f34694b6203c1e904f3365976282654558c8a42012bb0e37f17aa4d8301a|base=1.5|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
 desktop|stord|1.1|1063106|1884160|094c09b43d7fde50d260d5ead9521674dda975805446b3062164b26815fd4ca4|xorg|the desktop: windows, files, terminal, editor. Start it with startx
-desktop|xorg|1.3|780975|3471360|4627655326cde11b251ea3dfa36419d5771ba0753bff52e3306d884032e16f0a|-|the X window system: server (TinyX), fonts and startx
+desktop|xorg|1.4|780966|3471360|1b2d09224a2413a671343e04fdd67a1ad709941a8fd7067174a426a136d7fd46|-|the X window system: server (TinyX), fonts and startx
 editors|nano|8.4|313085|645120|c7d86be966eb7705d8c46d006f23c1ea8ef185d9bb0662d75cff7c649e19c890|-|small, friendly text editor
 editors|vim|9.1.1400-2|3208836|9963520|fdddc86054577e93bb1e801afd88a26ad5554b88522bbb64da132d3be50d1d61|-|the powerful text editor
+misc|chromium|159.0.8154.58|216557340|493322240|b7ea3a3c77f7a6b586a76106586380ac23c42b9a1129cd389f30f5fe0f016fdf|xorg|the Chromium web browser; needs stor 1.5. In the desktop menu, or type browser
 misc|fastfetch|2.47.0|512318|1392640|82724df20462056dfb8c8273abf3f54a3e725286f96389c37e623350fbd02679|-|system information next to the stor whale
 misc|storcord|1.0|2710058|3880960|9c16ce0bd4cb2d8c394a74fa193ea45114702d516d61e9ed7cb052dd581f30dd|xorg|an unofficial Discord client for the desktop
 net|rsync|3.4.1|423272|696320|624fb0a7a892bf9f71548b488207f62b8f647fb9d497e8aa66232f7efda54bc0|-|fast copying and mirroring of files, also over the network
