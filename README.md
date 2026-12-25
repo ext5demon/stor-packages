@@ -1,22 +1,34 @@
 # stor-packages
 
-Programs for **stor**, a small storage server OS. Its package manager `stopkg` downloads them from here:
+Packages for **stor**, a small storage server OS. Its package manager `stopkg` downloads them from here:
 
 ```
-stopkg -get            show what is available
-stopkg -get btop vim   download packages
-stopkg -ins            install what was downloaded
+stopkg -get                show what is available
+stopkg -get xorg stord     download packages (stopkg -get editors/ takes a whole folder)
+stopkg -ins                install what was downloaded
+stopkg -up                 download newer versions of what is installed, the system included
 ```
 
-| package | version | licence | original source |
-|---|---|---|---|
-| btop | 1.4.4 | Apache-2.0 | https://github.com/aristocratos/btop |
-| fastfetch | 2.47.0 | MIT | https://github.com/fastfetch-cli/fastfetch |
-| htop | 3.4.1 | GPL-2.0-or-later | https://github.com/htop-dev/htop |
-| nano | 8.4 | GPL-3.0-or-later | https://www.nano-editor.org |
-| rsync | 3.4.1 | GPL-3.0-or-later | https://rsync.samba.org |
-| vim | 9.1.1400 | Vim licence | https://github.com/vim/vim |
+stopkg installs only what you ask for. If a package needs another one, it tells you which.
 
-`index` lists the packages with their SHA-256 sums and is signed (`index.sig`, ECDSA P-256); stopkg refuses anything that does not match.
-The full source code of the GPL programs is in the `source-*` files. `ports.zip` has the build scripts and the changes made for stor
-(fastfetch: the stor logo and the stopkg package count; the others are built from unchanged sources). htop, nano and vim include ncurses (MIT style licence), all of them musl libc (MIT).
+| folder | package | what it is | licence | original source |
+|---|---|---|---|---|
+| base | kernel | the stor kernel | see `boot/LICENSES` in the package | |
+| base | base | init, shell, file server, stopkg | see `boot/LICENSES` in the package | |
+| base | limine | the boot loader | BSD-2-Clause | https://github.com/limine-bootloader/limine |
+| desktop | xorg | X server (TinyX), fonts, startx | MIT / X11 | https://github.com/tinycorelinux/tinyx |
+| desktop | stord | the desktop: windows, files, terminal, editor; needs xorg | Go fonts: BSD-3-Clause | `source/ports.zip` |
+| editors | nano | text editor | GPL-3.0-or-later | https://www.nano-editor.org |
+| editors | vim | text editor | Vim licence | https://github.com/vim/vim |
+| misc | fastfetch | system information | MIT | https://github.com/fastfetch-cli/fastfetch |
+| net | rsync | file copying | GPL-3.0-or-later | https://rsync.samba.org |
+| system | btop | resource monitor | Apache-2.0 | https://github.com/aristocratos/btop |
+| system | htop | process viewer | GPL-2.0-or-later | https://github.com/htop-dev/htop |
+
+`kernel` and `base` always have the same version and are installed together. Start the desktop with `startx`.
+
+`list` has the SHA-256 sums of all packages and is signed (`list.sig`, ECDSA P-256); stopkg refuses anything that does not match.
+`source/` has the full source code of the GPL programs, and `ports.zip` with the build scripts and the changes made for stor.
+htop, nano and vim include ncurses (MIT style licence), all programs musl libc (MIT).
+
+The `.spk` files and `index` at the top level are the old layout. stor 1.1 looks only there; stor 1.2 uses the folders.
