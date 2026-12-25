@@ -1,12 +1,13 @@
-stor-packages 2 1798233495
+stor-packages 2 1798235638
 base|base|1.4|246560|460800|a7eedfd94d6e36a076292b181e645fff7f12b8529e6e2f72f21abd65846fcca0|kernel=1.4|init, shell, file server and stopkg
 base|kernel|1.4|211854|450560|42c6e2601d2fd3ce51e2a74c4f8a7f001c6b7a3fb024b7aa97712de7bd17227d|base=1.4|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
-desktop|stord|1.0|1058786|1873920|f3877756eead3b5288bb8c325d86d78c341ecdca85df8c704eab0c356d490c0c|xorg|the desktop: windows, files, terminal, editor. Start it with startx
+desktop|stord|1.1|1063106|1884160|094c09b43d7fde50d260d5ead9521674dda975805446b3062164b26815fd4ca4|xorg|the desktop: windows, files, terminal, editor. Start it with startx
 desktop|xorg|1.3|780975|3471360|4627655326cde11b251ea3dfa36419d5771ba0753bff52e3306d884032e16f0a|-|the X window system: server (TinyX), fonts and startx
 editors|nano|8.4|313085|645120|c7d86be966eb7705d8c46d006f23c1ea8ef185d9bb0662d75cff7c649e19c890|-|small, friendly text editor
 editors|vim|9.1.1400-2|3208836|9963520|fdddc86054577e93bb1e801afd88a26ad5554b88522bbb64da132d3be50d1d61|-|the powerful text editor
 misc|fastfetch|2.47.0|512318|1392640|82724df20462056dfb8c8273abf3f54a3e725286f96389c37e623350fbd02679|-|system information next to the stor whale
+misc|storcord|1.0|2710058|3880960|9c16ce0bd4cb2d8c394a74fa193ea45114702d516d61e9ed7cb052dd581f30dd|xorg|an unofficial Discord client for the desktop
 net|rsync|3.4.1|423272|696320|624fb0a7a892bf9f71548b488207f62b8f647fb9d497e8aa66232f7efda54bc0|-|fast copying and mirroring of files, also over the network
 system|btop|1.4.4|755424|2007040|d9311b57bd8525c17fce8b7ae3dbaaa200e81c7c348d0034f08eb78ec4d13a0c|-|resource monitor with graphs
 system|htop|3.4.1|328599|655360|2a15d727de50ca3199982564981debcf4f655d0bef033451f0f8b2545ba56063|-|interactive process viewer

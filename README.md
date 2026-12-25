@@ -17,10 +17,11 @@ stopkg installs only what you ask for. If a package needs another one, it tells 
 | base | base | init, shell, file server, stopkg | see `boot/LICENSES` in the package | |
 | base | limine | the boot loader | BSD-2-Clause | https://github.com/limine-bootloader/limine |
 | desktop | xorg | X server (TinyX), fonts, startx | MIT / X11 | https://github.com/tinycorelinux/tinyx |
-| desktop | stord | the desktop: windows, files, terminal, editor; needs xorg | Go fonts: BSD-3-Clause | `source/ports.zip` |
+| desktop | stord | the desktop: windows, files, terminal, editor, screenshots with Ctrl+Shift+S; needs xorg | Go fonts: BSD-3-Clause | `source/ports.zip` |
 | editors | nano | text editor | GPL-3.0-or-later | https://www.nano-editor.org |
 | editors | vim | text editor | Vim licence | https://github.com/vim/vim |
 | misc | fastfetch | system information | MIT | https://github.com/fastfetch-cli/fastfetch |
+| misc | storcord | an unofficial Discord client for the desktop (text chat, pictures, files; no voice); needs xorg. Not made or endorsed by Discord, whose rules do not allow unofficial clients | emoji: Twemoji, CC-BY 4.0; Noto Sans: OFL; BearSSL: MIT | `source/ports.zip`, https://bearssl.org |
 | net | rsync | file copying | GPL-3.0-or-later | https://rsync.samba.org |
 | system | hwlist | lists the hardware of the computer, and saves it and the logs to the shared files (`hwlist -save`); works on stor 1.2 and later | names: PCI and USB ID lists, BSD-3-Clause | `source/ports.zip` |
 | system | btop | resource monitor | Apache-2.0 | https://github.com/aristocratos/btop |
