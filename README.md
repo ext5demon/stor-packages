@@ -22,6 +22,7 @@ stopkg installs only what you ask for. If a package needs another one, it tells 
 | editors | vim | text editor | Vim licence | https://github.com/vim/vim |
 | misc | fastfetch | system information | MIT | https://github.com/fastfetch-cli/fastfetch |
 | net | rsync | file copying | GPL-3.0-or-later | https://rsync.samba.org |
+| system | hwlist | lists the hardware of the computer, and saves it and the logs to the shared files (`hwlist -save`); works on stor 1.2 and later | names: PCI and USB ID lists, BSD-3-Clause | `source/ports.zip` |
 | system | btop | resource monitor | Apache-2.0 | https://github.com/aristocratos/btop |
 | system | htop | process viewer | GPL-2.0-or-later | https://github.com/htop-dev/htop |
 
