@@ -1,6 +1,6 @@
-stor-packages 2 1798312641
-base|base|1.9.3|261685|491520|d34e93e0e23a3f25ae01e8dd9c86cb8a96bc325930cb29e26c56e18e86d4547f|kernel=1.9.3|init, shell, file server and stopkg
-base|kernel|1.9.3|285336|583680|04a91257af19b54a7631d388a78d046705e5f95cfd5d8593d51c2b723a086c40|base=1.9.3|the stor kernel
+stor-packages 2 1798314629
+base|base|1.9.4|261750|491520|d6648f6f247d9fd1bc80a16e182ee40851dfa2f5d79cd66aae37c2d47331c1c3|kernel=1.9.4|init, shell, file server and stopkg
+base|kernel|1.9.4|288588|593920|fbdc88794d3f0959ab1a678bf28d7a7abdae5152ce1337f181f52cc756842292|base=1.9.4|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
 desktop|stord|1.4|1089626|1925120|9caff4a259be9c4421a058af30ff2ef95e4a736149769ee91ddf7d06495b1978|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
 desktop|xorg|1.7|785378|3481600|9f6afaac82cfb2c76b6a557cb9e2fd5daf74e0320d74dc3427f32a423231269d|-|the X window system: server (TinyX), fonts and startx
