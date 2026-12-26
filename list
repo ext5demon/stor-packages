@@ -1,15 +1,15 @@
-stor-packages 2 1798283992
+stor-packages 2 1798285326
 base|base|1.6|248798|460800|c69a4dd50fb51235daacb76d073814374d50ecb08921a75e7174f5f79c9fdd91|kernel=1.6|init, shell, file server and stopkg
 base|kernel|1.6|249789|512000|1a025922144ac579c3f11286033e46ac300337c83c3c0867ea90187dc2e9f0b8|base=1.6|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
 desktop|stord|1.1|1063106|1884160|094c09b43d7fde50d260d5ead9521674dda975805446b3062164b26815fd4ca4|xorg|the desktop: windows, files, terminal, editor. Start it with startx
 desktop|xorg|1.6|780964|3471360|588d034e4e39df85c374ce333cc3dc27759c30670c683df37f106ffd72170ac8|-|the X window system: server (TinyX), fonts and startx
 editors|nano|8.4|313085|645120|c7d86be966eb7705d8c46d006f23c1ea8ef185d9bb0662d75cff7c649e19c890|-|small, friendly text editor
-editors|vim|9.1.1400-2|3208836|9963520|fdddc86054577e93bb1e801afd88a26ad5554b88522bbb64da132d3be50d1d61|-|the powerful text editor
+editors|vim|9.1.1400|3040636|9226240|3f4dff39718f7135ac9bfb248c6dd6fc91fc465cd00267959cd61ed97b848568|-|the powerful text editor
 misc|chromium|159.0.8154.58-2|216581727|493342720|2dc28f888fd5ad5216abc2a702661b626d9853c61a897a175189df765935fb50|xorg|the Chromium web browser; needs stor 1.6. In the desktop menu, or type browser
 misc|fastfetch|2.47.0|512318|1392640|82724df20462056dfb8c8273abf3f54a3e725286f96389c37e623350fbd02679|-|system information next to the stor whale
 misc|storcord|1.0|2710058|3880960|9c16ce0bd4cb2d8c394a74fa193ea45114702d516d61e9ed7cb052dd581f30dd|xorg|an unofficial Discord client for the desktop
 net|rsync|3.4.1|423272|696320|624fb0a7a892bf9f71548b488207f62b8f647fb9d497e8aa66232f7efda54bc0|-|fast copying and mirroring of files, also over the network
 system|btop|1.4.4|755424|2007040|d9311b57bd8525c17fce8b7ae3dbaaa200e81c7c348d0034f08eb78ec4d13a0c|-|resource monitor with graphs
 system|htop|3.4.1|328599|655360|2a15d727de50ca3199982564981debcf4f655d0bef033451f0f8b2545ba56063|-|interactive process viewer
-system|hwlist|1.0|505106|1740800|b172541e368c3433dabbd14412f1e3e4914680e35819fa2de2c956164abbd9e3|-|lists the hardware of the computer
+system|hwlist|1.1|506511|1740800|fdd1b74ba0888ad55e2449cee705606e1037a3e472fce6d7f9aea367698a7b03|-|lists the hardware of the computer, with the graphics and sound chips in detail

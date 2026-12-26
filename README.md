@@ -25,7 +25,7 @@ stopkg installs only what you ask for. If a package needs another one, it tells 
 | misc | storcord | an unofficial Discord client for the desktop (text chat, pictures, files; no voice); needs xorg. Not made or endorsed by Discord, whose rules do not allow unofficial clients | emoji: Twemoji, CC-BY 4.0; Noto Sans: OFL; BearSSL: MIT | `source/ports.zip`, https://bearssl.org |
 | misc | chromium | the Chromium web browser, 217 MB to download and 480 MB installed; needs xorg and stor 1.6. The ready-made build of Alpine Linux v3.25; the only change is in the C library beside it (`ports/chromium/muslfix.py`). Not made or endorsed by Google or Alpine. It runs as an ordinary user and inside Chromium's own sandbox. There is no graphics card driver yet, so everything is drawn by the processor | BSD-3-Clause; its libraries: see `share/licenses/chromium/README` in the package | https://www.chromium.org, https://gitlab.alpinelinux.org/alpine/aports |
 | net | rsync | file copying | GPL-3.0-or-later | https://rsync.samba.org |
-| system | hwlist | lists the hardware of the computer, and saves it and the logs to the shared files (`hwlist -save`); works on stor 1.2 and later | names: PCI and USB ID lists, BSD-3-Clause | `source/ports.zip` |
+| system | hwlist | lists the hardware of the computer with the graphics and sound chips in detail, and saves it, the logs and the BIOS of an AMD graphics chip to the shared files (`hwlist -save`); works on stor 1.2 and later | names: PCI and USB ID lists, BSD-3-Clause | `source/ports.zip` |
 | system | btop | resource monitor | Apache-2.0 | https://github.com/aristocratos/btop |
 | system | htop | process viewer | GPL-2.0-or-later | https://github.com/htop-dev/htop |
 
