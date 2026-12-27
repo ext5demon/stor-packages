@@ -1,21 +1,68 @@
-stor-packages 2 1798314629
+stor-packages 2 1798390621 about 8815c682c3a845676a2bac4a647b64e560c5bce41dcf081043620cda925065e3 407401
 base|base|1.9.4|261750|491520|d6648f6f247d9fd1bc80a16e182ee40851dfa2f5d79cd66aae37c2d47331c1c3|kernel=1.9.4|init, shell, file server and stopkg
 base|kernel|1.9.4|288588|593920|fbdc88794d3f0959ab1a678bf28d7a7abdae5152ce1337f181f52cc756842292|base=1.9.4|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
-desktop|stord|1.4|1089626|1925120|9caff4a259be9c4421a058af30ff2ef95e4a736149769ee91ddf7d06495b1978|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
-desktop|xorg|1.7|785378|3481600|9f6afaac82cfb2c76b6a557cb9e2fd5daf74e0320d74dc3427f32a423231269d|-|the X window system: server (TinyX), fonts and startx
+desktop|stord|2.0rc5|4459938|6604800|b2f27b6391da4479755c692cc71b118acc27ad0660629563f34cc9fe0e4ccadd|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
+desktop|xorg|2.0rc5|810241|3522560|95e106e8fa10d31469a6b925d7a2c45d9760e2841628b1533ef603b04edefd49|-|the X window system: server (TinyX), fonts and startx
+dev|jq|1.7.1|340986|808960|08046c0f4e2a316ff1e1c8266b42cc62eddcf688e38821de07a373209a69a0f0|-|picks apart and changes JSON data
+dev|lua|5.4.7|260600|491520|892ee146dbecdd234c3bd7afb5db89d4fb8d87b94f6f8a7add979d1654610717|-|a small, fast programming language
+dev|python|3.13.3|10077213|30433280|80c1e041ded3a8298d88bd6642686d3458f46967c4455d91091d4234e3664912|-|the programming language, with its whole library
+dev|sqlite|3.49.1|694844|1259520|d51b868560f16b37a6089c9dcb87148fe72b640bb4613fa9096f34f2931bb839|-|a complete database in one small program and one file
+dev|tcc|0.9.27|902612|3573760|2fde82b636c5a8f01e2fd2e26f60367f029720b711270d9275ef3a95ab9ed489|-|a tiny, very fast C compiler, with a C library
 drivers|advancedstor|0.2.1|124787|481280|31a88dc0556c67bd6212df42e334fc911a73ad81f0de1413b236dce761a5d443|-|stor's own graphics driver for AMD Renoir and Lucienne: OpenGL on the graphics chip, needs stor 1.9 and mesa
 drivers|mesa|25.0.7|65722550|201922560|53d2bbd79d8b84946f76bc812a7e4436a77502756ca7cf5dee12c1c0770c4faa|glibc opengl|draws OpenGL on the processor (llvmpipe)
+editors|hexedit|1.6|128256|235520|f4a748455bd1eebc3fd12b1caf41c3253b0b12361c1396e71182d5efdf498947|-|looks at and changes the bytes of a file
+editors|joe|4.6|510220|1474560|b7ef409d1dd65a340e66487dc09d733ee52b060c18734083279addfa32202c53|-|a text editor that knows the keys of WordStar and others
+editors|mg|3.7|173214|327680|fc3a79fb0349e13d396421dc041f8ece96d443aa472fdd42798a5b7395ce2c27|-|Emacs, but tiny
 editors|nano|8.4|313085|645120|c7d86be966eb7705d8c46d006f23c1ea8ef185d9bb0662d75cff7c649e19c890|-|small, friendly text editor
 editors|vim|9.1.1400-2|3208836|9963520|fdddc86054577e93bb1e801afd88a26ad5554b88522bbb64da132d3be50d1d61|-|the powerful text editor
+games|2048|1.0.3|20276|40960|5b092c2b32b674e19e7a084609ad267e3dbe636c855c4d308d10f88f8c24f97c|-|slide the numbers together until they make 2048
+games|cmatrix|2.0|133609|256000|ef259ca35c3e6752dda4af50b882aacb757d4531c44d913e8df855d4bae6e96e|-|green letters rain down the screen
+games|doom|1.0|21908342|58951680|010a6480f97f1efb36a2baaf2d8f49e90c1697a338f1dd9bfe526108aa37ef42|xorg|Doom, with two whole games full of free levels: Freedoom
+games|dosbox|0.74.3|2023402|4536320|94c32132e8cdf104be58ddda994645c741f9371b5eed0587c7feafe790b246a6|xorg|runs programs and games from the time of DOS
+games|frotz|2.55|171338|317440|b7a19132339cab240674d1ae7d78daeb7289bc7edff62e27a12ed8e32588ee2d|-|plays text adventures, the classic ones and new ones
+games|mgba|0.10.5|1405479|2959360|64a32f0f686dc6bd244cad34d1a0177ab233888545aaff130ef60b26c51902eb|xorg|plays Game Boy and Game Boy Advance games you own
+games|nethack|3.6.7|1696740|3840000|9154dd3818a4d0d219644c26e1ec94b71bec496175c6d6a9c46a76e4ac919e4c|-|the deep dungeon crawl everyone dies in, since 1987
 games|prismlauncher|12.0.0-1|49644665|124262400|499de6b51e4a0922a30b822f5c0a0ac370c17058b7c0a4af1f24fe6cdd75396e|xorg glibc opengl mesa|Prism Launcher for Minecraft, compiled from its source; in the desktop menu, or type prism
+games|sl|5.02|109180|204800|3d46160b89ad64df6769754d2efc08bd8f8fc942a778ff247934ad8078e8744b|-|a steam train, for everyone who types sl instead of ls
+games|stockfish|11|410736|983040|e6dbc4c6ef2080ed4255e7a36a547af0a1a9b4d767afdf30d06a7e642bc54dda|-|one of the strongest chess players there is; type: go movetime 1000
+games|vitetris|0.59.1|75076|133120|17989410498cfbf70f97ed8f79af67409a8749d52593f57981b0dd8c3124818a|-|falling blocks in the terminal, alone or for two
+media|ffmpeg|7.1.1|21181218|45240320|6475c1578527087b5f3cff224fe874a99e19bc3252acfc122b3db5dc1ae83fdb|xorg|plays, converts and records films and music (ffplay, ffmpeg)
+media|mpg123|1.32.10|271923|552960|f3c7963eeeb9a723cce0d5ec927efbe342c0fcf25bfcaac938ca1e9d0050a970|-|plays MP3 music, files and internet radio, in the terminal
+media|mupdf|1.25.6|4064402|7372800|30293b32ff68ebab418680898849e875c205a997dc74b90da554e4c69b2b0c71|xorg|shows PDF files, e-books and comics
+media|sox|14.4.2|298330|583680|a1ceb0b0f882ddbaf492e3653756ea3b268d05f601e0073563d2dbabb23706b5|-|cuts, mixes and converts sound files
 misc|chromium|159.0.8154.58-3|216582077|493342720|276a59b6c47ef2cfd42a940757f20b3682ff8a0dd69a41ae18a50f3260b59c65|xorg|the Chromium web browser, now with sound; needs stor 1.7. In the desktop menu, or type browser
-misc|fastfetch|2.47.0|512318|1392640|82724df20462056dfb8c8273abf3f54a3e725286f96389c37e623350fbd02679|-|system information next to the stor whale
+misc|fastfetch|2.47.0-1|518258|1402880|da60cdcb4bce9bb895c6bb531a67e038909dd2fc0786314f750e0d2d36fdbe0e|-|system information next to the stor whale
 misc|storcord|1.0|2710058|3880960|9c16ce0bd4cb2d8c394a74fa193ea45114702d516d61e9ed7cb052dd581f30dd|xorg|an unofficial Discord client for the desktop
+misc|xcalc|1.1.2|915940|1546240|94fb2276db0a005ccebc171fd2d548e26b52ca052cfb00efc26e0c4545a1e943|xorg|a pocket calculator with scientific keys
+misc|xclock|1.1.1|888964|1464320|46a656e54dc0c032eea942eba97c27c22142204131b47c6b4f64cc4d8268f776|xorg|a clock with hands for the desktop
+misc|xeyes|1.3.0|843847|1372160|dc36a40da5cfb0965fff2c0b8fa3ced29694e2532e4c15aede33b5ba1f63bc2b|xorg|a pair of eyes that follows the pointer
+net|curl|8.13.0|827819|1617920|cb7af89d7bf66fd974d0fa746cb79ffa5b2ad2bfc639103d3347878eaa4c9680|-|fetches anything from the internet, by address
+net|dillo|3.2.0|3336886|5847040|4ba0beb31840dd4a0fe355fa5259f7514ee2c342fbad180309ba60ff1fac1130|xorg|a tiny, very fast web browser for simple pages
+net|iperf3|3.18|113097|225280|81bb985f4cd85068ce0f838b442710322d03a9f64b16074cede7fed4a917463f|-|measures how fast the network is
+net|links|2.30|1002181|2181120|03404d7856c7f83b25062e1748d298d43bb142cbdd89f7d6f355d37c11682777|-|browses the web in the terminal, with menus and tables
+net|lynx|2.9.2|1356910|2723840|e3de545ac5a87d04ff41bb8ef21dd78694a8d05324fd19230b9722bf652510fc|-|the oldest web browser still in use, in the terminal
 net|rsync|3.4.1|423272|696320|624fb0a7a892bf9f71548b488207f62b8f647fb9d497e8aa66232f7efda54bc0|-|fast copying and mirroring of files, also over the network
+net|socat|1.8.0.3|183076|389120|4c630c09b0290aab645353d156327878c50091de362970154c632146dd5bdfd0|-|connects any two things that carry data: network, files, programs
 net|ssh|2026.95|583372|1116160|d72a7dbdb2bc8b2559cc0ac7e75c3e2d4d2641aa4ce53ac6966ea4a2e20c028e|-|SSH: log in from another computer and copy files (Dropbear). Turn it on with: sshd
+net|whois|5.5.23|81480|163840|fd82126644b26394fc9da91bb1f9e2d4ce7928077f73949817f663a0c71575d1|-|tells whom an internet address belongs to
+system|7zip|24.09|1375856|2877440|e321e7e4c1b78da0d86ae34444b55238f2a33e489f31c49f4a7ca569db647ded|-|opens and makes 7z, zip, tar, iso, rar and many other archives
+system|bash|5.2.37|725644|1310720|538d35a178a63d9507ba19e35eb9bca1fdbd9415df59a3dd73d5f20a43deecb4|-|the shell most scripts are written for
+system|bc|1.08.1|111050|215040|516a397669bb78b8920a8fc620d803ddf6acd1af80f66c4b52587bec18c10508|-|a calculator with as many digits as you like
 system|btop|1.4.4|755424|2007040|d9311b57bd8525c17fce8b7ae3dbaaa200e81c7c348d0034f08eb78ec4d13a0c|-|resource monitor with graphs
+system|dos2unix|7.5.2|79504|163840|e8155d0f216ee43b768c0df009ed0de2dd15b754278daf15e7fbe1f73fc41ba9|-|turns the line ends of Windows texts into Unix ones and back
 system|glibc|2.41|4873887|11857920|f1d8a6e92cbb29b4ee9cb838bee47997620d7cf787f49d81f733093b8236039f|-|the GNU C library and common libraries, for programs made for Linux; needs stor 1.8
 system|htop|3.4.1|328599|655360|2a15d727de50ca3199982564981debcf4f655d0bef033451f0f8b2545ba56063|-|interactive process viewer
 system|hwlist|1.1|506511|1740800|fdd1b74ba0888ad55e2449cee705606e1037a3e472fce6d7f9aea367698a7b03|-|lists the hardware of the computer, with the graphics and sound chips in detail
+system|less|668|204847|409600|8caa1cf67e613c47eab1402cd0396249e27ff61b79b9cbd75b23298f4e79c298|-|shows long texts page by page
+system|lz4|1.10.0|123712|245760|ed8fd860dfbf8437871c5cf404e210a03dc6022094fa4c971c14d2205aa1214f|-|packs and unpacks faster than anything else
+system|ncdu|1.22|157852|296960|ee5c37342c42724a1078d502fdb5cffe5dfa30caa65135cf41f286d0c0bfe8ae|-|shows what takes up the space on the disk
+system|nnn|5.1|201989|368640|8fdc7d41cdd5190de2a84c56e0ffa252810fe5ab69517279aef5a7a96f862ace|-|a tiny, very fast file manager for the terminal
 system|opengl|1.7.0-2|322944|1669120|81ffec9826595b724762e62cfc10150d2a65f2f8f3614161df4ea8ba937f370a|glibc|OpenGL for programs: libGL, libEGL and GLX
+system|pv|1.9.31|91847|184320|2e278ffca42385d982ced8bfd7e619c6c8dc8c44fa17b201666741de506cf4a1|-|shows how fast data runs through a pipe
+system|tmux|3.5a|483073|1024000|d0b4800b279092a5e29cdf0a838e10e1b5abca811d1b967bb68ca347043c8f57|-|several terminals in one, and they go on running when you leave
+system|tree|2.2.1|75071|143360|7ed0976cd0f329920f9d79e6e65837d45ebe4a6568597ba939c632393d057f03|-|draws folders and what is in them as a tree
+system|tty-clock|2.3|119921|225280|10bc72ea37de76676165a0bbaad5705e4ef1d6d6cc37dfaa0c43c3164db47dbe|-|a large digital clock in the terminal
+system|units|2.24|288649|829440|cc81cd33803bace9a2257c467778abafee532d7e3634dac8225b7a366c715fc6|-|converts between thousands of units
+system|xz|5.8.1|433427|798720|957c08afaa17522f2f073e8634ad60ddc0e02a247c7d39a82e890c3988d3f00f|-|packs very small: .xz files
+system|zstd|1.5.7|313950|686080|2ce67b844d289aabb592cf31283d73d791974dc7b7e78e838b4edbe9916d3917|-|packs small and unpacks very fast
