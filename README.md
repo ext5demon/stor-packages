@@ -1,6 +1,8 @@
 # stor-packages: edge
 
-**This is the edge branch, for test versions. Now the same as main: stor 2.0.**
+**This is the edge branch, for test versions. Now: stor 2.0.1 rc1.**
+
+New in it: a new scheduler and exact timers (programs, sound and input wait much less for each other), a file window in Chromium and Discord to upload and save, GIFs and videos in Discord, one clipboard for all programs that keeps text, pictures and files after the program is closed, and less work for what is hidden on the screen.
 
 Packages for **stor**, a small OS written from scratch. Its package manager `stopkg` downloads them from here:
 
@@ -15,7 +17,7 @@ stopkg -up -ins            the same, and install them right away (stor 1.5 and l
 There are two branches:
 
 - **main**: finished versions. Now: **stor 2.0**.
-- **edge**: test versions of the next stor, when there are any. Now the same as main.
+- **edge**: test versions of the next stor. Now: **stor 2.0.1 rc1**.
 
 `stopkg -branch edge` and `stopkg -branch main` choose one.
 
@@ -130,7 +132,7 @@ If a package needs others, stopkg tells you which. If it needs more than 10, sto
 | misc | xeyes | a pair of eyes that follows the pointer; needs xorg | X11 licence | https://www.x.org |
 | net | curl | fetches anything from the internet, by address | curl licence (MIT-like) | https://curl.se |
 | net | dillo | a tiny, very fast web browser for simple pages; needs xorg | GPL 3 | `source/dillo-3.2.0.tar.gz`, https://dillo-browser.org, `source/fltk-1.3.10-source.tar.gz` |
-| net | discord | Discord: the real app, fetched from Discord on the first start; needs cups-libs, gtk3, libnotify, libpulse, nss, xorg. Needs stor 2.0. Discord itself is not in this package | Discord's own terms | https://discord.com |
+| net | discord | Discord: the real app, fetched from Discord on the first start; needs cups-libs, gtk3, libnotify, libpulse, nss, xorg. Needs stor 2.0; uploads need the desktop of 2.0.1. Discord itself is not in this package | Discord's own terms | https://discord.com |
 | net | iperf3 | measures how fast the network is | BSD | https://software.es.net/iperf/ |
 | net | links | browses the web in the terminal, with menus and tables | GPL 2 | `source/links-2.30.tar.bz2`, http://links.twibright.com |
 | net | lynx | the oldest web browser still in use, in the terminal | GPL 2 | `source/lynx2.9.2.tar.bz2`, https://lynx.invisible-island.net |

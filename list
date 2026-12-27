@@ -1,9 +1,9 @@
-stor-packages 2 1798398437 about 3e4f34deb3d188d5ecda17efdabd31923221f557d32f9b4dcdc663ac6c13bd55 452542
-base|base|2.0|2168920|4751360|52455f1dd8294b72b02c9a95829e0c9f43528e564dd8d46becfad1ab36e3816e|kernel=2.0|init, shell and stopkg
-base|kernel|2.0|337232|675840|6ae2011f2f2dc60bf7ba15a0e762e8503a668a21b89c93b8b3fc7be76c532573|base=2.0|the stor kernel
+stor-packages 2 1798408086 about 3e4f34deb3d188d5ecda17efdabd31923221f557d32f9b4dcdc663ac6c13bd55 452542
+base|base|2.0.1rc1|2168940|4751360|674d715b31f1b94ac50e4939bb0b6c36de5671528d0305b098856a77d8fd337a|kernel=2.0.1rc1|init, shell and stopkg
+base|kernel|2.0.1rc1|340952|686080|3107354a100f78a6b24559f5f964e3d45b7db0b007df7c909b0d63370ba81c1f|base=2.0.1rc1|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
-desktop|stord|2.0|4469418|6615040|6b071e4dd2adb6d1c25693a7ad93c9d36530c09e4cf4e7eb49f07aae68e0f189|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
-desktop|xorg|2.0|813317|3522560|d96e7b895ab702b39d94876cfaeb47b25210b32f333b964079fb06309f605d69|-|the X window system: server (TinyX), fonts and startx
+desktop|stord|2.0.1rc1|4533665|6748160|2601f43e3de0c5296d6f4341763b0bf44709042f155bf1b2747c013cfc7d8fb0|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
+desktop|xorg|2.0.1rc1|813371|3522560|e837d60675854727072c45e86c0c826682aa332e890d9bce6f29b4841085ad3c|-|the X window system: server (TinyX), fonts and startx
 dev|entr|5.7|41209|71680|3faf1f3b0cb7ceb4b48d25c3b7f081886d5010088e272f889553f8a6589f2991|-|runs a command whenever a file changes
 dev|git|2.49.0|3197036|6184960|0fb690a756d08e5243221ce28bedcc02f07e9ffb50b9ae76b20c49357e659a47|curl|keeps every version of your files and works with GitHub and others
 dev|jq|1.7.1|340986|808960|08046c0f4e2a316ff1e1c8266b42cc62eddcf688e38821de07a373209a69a0f0|-|picks apart and changes JSON data
@@ -93,7 +93,7 @@ misc|xclock|1.1.1|888964|1464320|46a656e54dc0c032eea942eba97c27c22142204131b47c6
 misc|xeyes|1.3.0|843847|1372160|dc36a40da5cfb0965fff2c0b8fa3ced29694e2532e4c15aede33b5ba1f63bc2b|xorg|a pair of eyes that follows the pointer
 net|curl|8.13.0|827819|1617920|cb7af89d7bf66fd974d0fa746cb79ffa5b2ad2bfc639103d3347878eaa4c9680|-|fetches anything from the internet, by address
 net|dillo|3.2.0|3336886|5847040|4ba0beb31840dd4a0fe355fa5259f7514ee2c342fbad180309ba60ff1fac1130|xorg|a tiny, very fast web browser for simple pages
-net|discord|1.0|815984|1290240|14bfd1640692a797ae3c5963213ba62080a8aca55370d722ec99c5cc03e25cac|cups-libs gtk3 libnotify libpulse nss xorg|Discord: the real app, fetched from Discord on the first start
+net|discord|1.1|820835|1300480|adab4a8c606519b6dedb1f42ecc135cd0780d9666c9f688da54be0fd9f33047a|cups-libs gtk3 libnotify libpulse nss xorg|Discord: the real app, fetched from Discord on the first start
 net|iperf3|3.18|113097|225280|81bb985f4cd85068ce0f838b442710322d03a9f64b16074cede7fed4a917463f|-|measures how fast the network is
 net|links|2.30|1002181|2181120|03404d7856c7f83b25062e1748d298d43bb142cbdd89f7d6f355d37c11682777|-|browses the web in the terminal, with menus and tables
 net|lynx|2.9.2|1356910|2723840|e3de545ac5a87d04ff41bb8ef21dd78694a8d05324fd19230b9722bf652510fc|-|the oldest web browser still in use, in the terminal
