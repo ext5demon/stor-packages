@@ -1,4 +1,4 @@
-stor-packages 2 1798408086 about 3e4f34deb3d188d5ecda17efdabd31923221f557d32f9b4dcdc663ac6c13bd55 452542
+stor-packages 2 1798408581 about 3e4f34deb3d188d5ecda17efdabd31923221f557d32f9b4dcdc663ac6c13bd55 452542
 base|base|2.0.1rc1|2168940|4751360|674d715b31f1b94ac50e4939bb0b6c36de5671528d0305b098856a77d8fd337a|kernel=2.0.1rc1|init, shell and stopkg
 base|kernel|2.0.1rc1|340952|686080|3107354a100f78a6b24559f5f964e3d45b7db0b007df7c909b0d63370ba81c1f|base=2.0.1rc1|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
@@ -93,7 +93,7 @@ misc|xclock|1.1.1|888964|1464320|46a656e54dc0c032eea942eba97c27c22142204131b47c6
 misc|xeyes|1.3.0|843847|1372160|dc36a40da5cfb0965fff2c0b8fa3ced29694e2532e4c15aede33b5ba1f63bc2b|xorg|a pair of eyes that follows the pointer
 net|curl|8.13.0|827819|1617920|cb7af89d7bf66fd974d0fa746cb79ffa5b2ad2bfc639103d3347878eaa4c9680|-|fetches anything from the internet, by address
 net|dillo|3.2.0|3336886|5847040|4ba0beb31840dd4a0fe355fa5259f7514ee2c342fbad180309ba60ff1fac1130|xorg|a tiny, very fast web browser for simple pages
-net|discord|1.1|820835|1300480|adab4a8c606519b6dedb1f42ecc135cd0780d9666c9f688da54be0fd9f33047a|cups-libs gtk3 libnotify libpulse nss xorg|Discord: the real app, fetched from Discord on the first start
+net|discord|1.2|820882|1300480|55f2dad0935cdd785f737c70b5aa9aa53a80d7d92b24808c5fceffe8e24e597f|cups-libs gtk3 libnotify libpulse nss xorg|Discord: the real app, fetched from Discord on the first start
 net|iperf3|3.18|113097|225280|81bb985f4cd85068ce0f838b442710322d03a9f64b16074cede7fed4a917463f|-|measures how fast the network is
 net|links|2.30|1002181|2181120|03404d7856c7f83b25062e1748d298d43bb142cbdd89f7d6f355d37c11682777|-|browses the web in the terminal, with menus and tables
 net|lynx|2.9.2|1356910|2723840|e3de545ac5a87d04ff41bb8ef21dd78694a8d05324fd19230b9722bf652510fc|-|the oldest web browser still in use, in the terminal
