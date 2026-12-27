@@ -12,34 +12,38 @@ stopkg -up -ins            the same, and install them right away (stor 1.5 and l
 
 There are two branches:
 
-- **main**: for stor 1.9.4, the finished version.
-- **edge**: test versions (release candidates), the kernel included. Newer, less tested.
+- **main**: finished versions. Now: **stor 2.0**.
+- **edge**: test versions of the next stor, when there are any. Now the same as main.
 
-From stor 2.0 rc5 on, `stopkg -branch edge` and `stopkg -branch main` choose one. On stor 1.9.4 type this once instead:
+`stopkg -branch edge` and `stopkg -branch main` choose one.
+
+### From stor 1.9.4 to 2.0
 
 ```
-stopkg -repo https://raw.githubusercontent.com/ext5demon/stor-packages/edge
 stopkg -up -ins
-stopkg -get sharing        file sharing is a package of its own from 2.0 on
-stopkg -ins
 reboot
 ```
 
-`stopkg -undo` goes back to the kernel and base from before the update.
+After the restart run `stopkg -up -ins` once more: the stopkg of 1.9.4 does not see that 2.0 is newer than 2.0rc5, so a desktop from a test version is updated only then.
 
-`obs`, `git`, `make` and `entr` need stor 2.0 and are only in edge until it is finished.
+File sharing is a package of its own from 2.0 on. If you use it: `stopkg -get sharing`, `stopkg -ins`. `stopkg -undo` goes back to the kernel and base from before the update.
 
-stopkg installs only what you ask for. If a package needs another one, it tells you which.
+### Dependencies
+
+If a package needs others, stopkg tells you which. If it needs more than 10, stopkg gets and installs them by itself; the Store of the desktop always does. Libraries are packages of their own, in `libs/`: unchanged files of Debian 13.
 
 | folder | package | what it is | licence | original source |
 |---|---|---|---|---|
-| base | base | init, shell, file server, stopkg | see `boot/LICENSES` in the package | |
+| base | base | init, shell, installer, stopkg. File sharing is a package of its own now: `sharing` | see `boot/LICENSES` in the package | |
 | base | kernel | the stor kernel | see `boot/LICENSES` in the package | |
 | base | limine | the boot loader | BSD-2-Clause | https://github.com/limine-bootloader/limine |
-| desktop | stord | the desktop, test version of the new one for stor 2.0: glass look, login screen, store, files, terminal, editor, settings, system sounds. Works on stor 1.9.4; the login screen at the start of the computer comes with stor 2.0; needs xorg. For the glass look also glibc, opengl and mesa | MIT; Inter and JetBrains Mono: OFL | `source/ports.zip` |
+| desktop | stord | the desktop: glass look, login screen, store, files, terminal, editor, settings, system sounds; needs xorg. For the glass look also glibc, opengl and mesa | MIT; Inter and JetBrains Mono: OFL | `source/ports.zip` |
 | desktop | xorg | X server (TinyX), fonts, startx | MIT / X11 | https://github.com/tinycorelinux/tinyx |
+| dev | entr | runs a command whenever a file changes | ISC | https://eradman.com/entrproject/ |
+| dev | git | keeps every version of your files and works with GitHub and others; needs curl | GPL 2 | `source/git-2.49.0.tar.xz`, https://git-scm.com |
 | dev | jq | picks apart and changes JSON data | MIT | https://jqlang.org |
 | dev | lua | a small, fast programming language | MIT | https://www.lua.org |
+| dev | make | builds programs from a Makefile | GPL 3 | `source/make-4.4.1.tar.gz`, https://www.gnu.org/software/make/ |
 | dev | python | the programming language, with its whole library, 10 MB to download. No `ssl` and `ctypes` modules yet | PSF licence | https://www.python.org |
 | dev | sqlite | a complete database in one small program and one file | public domain | https://sqlite.org |
 | dev | tcc | a tiny, very fast C compiler, with a C library | LGPL 2.1 | `source/tcc-0.9.27.tar.bz2`, https://bellard.org/tcc/ |
@@ -61,9 +65,60 @@ stopkg installs only what you ask for. If a package needs another one, it tells 
 | games | sl | a steam train, for everyone who types sl instead of ls | free (Toyoda Masashi) | https://github.com/mtoyoda/sl |
 | games | stockfish | one of the strongest chess players there is; type: go movetime 1000 | GPL 3 | `source/sf_11.tar.gz`, https://stockfishchess.org |
 | games | vitetris | falling blocks in the terminal, alone or for two | BSD | https://github.com/vicgeralds/vitetris |
+| libs | alsa-lib | sound for programs; needs glibc | in the package | https://sources.debian.org |
+| libs | at-spi2 | lets screen readers look into windows; needs dbus-libs, glib2, xlibs | in the package | https://sources.debian.org |
+| libs | avahi-libs | finds devices in the local network; needs dbus-libs | in the package | https://sources.debian.org |
+| libs | brotli | unpacks what web servers send; needs glibc | in the package | https://sources.debian.org |
+| libs | bzip2-libs | packs and unpacks .bz2; needs glibc | in the package | https://sources.debian.org |
+| libs | cairo | draws lines, shapes and text; needs fontconfig, glib2, pixman, xlibs | in the package | https://sources.debian.org |
+| libs | cups-libs | talks to printers; needs avahi-libs, gnutls, krb5-libs | in the package | https://sources.debian.org |
+| libs | dbus-libs | lets programs talk to each other; needs systemd-libs | in the package | https://sources.debian.org |
+| libs | e2fsprogs-libs | error texts other libraries use; needs glibc | in the package | https://sources.debian.org |
+| libs | fontconfig | finds the right font; needs fonts-dejavu, freetype | in the package | https://sources.debian.org |
+| libs | fonts-dejavu | the DejaVu fonts | in the package | https://sources.debian.org |
+| libs | freetype | draws letters from font files; needs brotli, bzip2-libs, libpng | in the package | https://sources.debian.org |
+| libs | fribidi | text that runs from right to left; needs glibc | in the package | https://sources.debian.org |
+| libs | gdk-pixbuf | loads pictures; needs glib2, libjpeg-turbo, libpng, shared-mime-info | in the package | https://sources.debian.org |
+| libs | glib2 | the base of GTK programs; needs util-linux-libs | in the package | https://sources.debian.org |
+| libs | gmp | calculates with very large numbers; needs glibc | in the package | https://sources.debian.org |
+| libs | gnutls | encrypted connections; needs libidn2, libtasn1, nettle, p11-kit | in the package | https://sources.debian.org |
+| libs | graphite2 | fonts for complicated scripts; needs glibc | in the package | https://sources.debian.org |
+| libs | gtk3 | windows, buttons and dialogs; needs at-spi2, gdk-pixbuf, libcloudproviders, libepoxy, libxkbcommon, pango, wayland-libs | in the package | https://sources.debian.org |
+| libs | harfbuzz | puts letters together to words; needs freetype, glib2, graphite2 | in the package | https://sources.debian.org |
+| libs | keyutils-libs | keeps keys in the kernel; needs glibc | in the package | https://sources.debian.org |
+| libs | krb5-libs | sign-in in company networks; needs e2fsprogs-libs, keyutils-libs | in the package | https://sources.debian.org |
+| libs | libcap | rights of programs; needs glibc | in the package | https://sources.debian.org |
+| libs | libcloudproviders | cloud folders in file dialogs; needs glib2 | in the package | https://sources.debian.org |
+| libs | libdatrie | word lists, for libthai; needs glibc | in the package | https://sources.debian.org |
+| libs | libepoxy | finds the functions of OpenGL; needs glibc | in the package | https://sources.debian.org |
+| libs | libidn2 | web addresses with special letters; needs libunistring | in the package | https://sources.debian.org |
+| libs | libjpeg-turbo | loads and saves JPEG pictures; needs glibc | in the package | https://sources.debian.org |
+| libs | libnotify | sends notifications; needs gdk-pixbuf | in the package | https://sources.debian.org |
+| libs | libpng | loads and saves PNG pictures; needs glibc | in the package | https://sources.debian.org |
+| libs | libpulse | PulseAudio programs play and record through stor; needs alsa-lib | in the package | `source/ports.zip` |
+| libs | libselinux | asks for security labels; needs pcre2 | in the package | https://sources.debian.org |
+| libs | libtasn1 | reads certificates; needs glibc | in the package | https://sources.debian.org |
+| libs | libthai | Thai text; needs libdatrie | in the package | https://sources.debian.org |
+| libs | libunistring | works with Unicode text; needs glibc | in the package | https://sources.debian.org |
+| libs | libxkbcommon | keyboard layouts; needs glibc, xkb-data | in the package | https://sources.debian.org |
+| libs | nettle | encryption, for GnuTLS; needs gmp | in the package | https://sources.debian.org |
+| libs | nspr | the base of NSS; needs glibc | in the package | https://sources.debian.org |
+| libs | nss | certificates and encryption, from Mozilla; needs nspr, sqlite-libs | in the package | https://sources.debian.org |
+| libs | p11-kit | access to certificates and keys; needs glibc | in the package | https://sources.debian.org |
+| libs | pango | lays out text; needs cairo, fribidi, harfbuzz, libthai | in the package | https://sources.debian.org |
+| libs | pcre2 | searches text by patterns; needs glibc | in the package | https://sources.debian.org |
+| libs | pixman | mixes pictures, for cairo; needs glibc | in the package | https://sources.debian.org |
+| libs | shared-mime-info | tells what kind of file something is | in the package | https://sources.debian.org |
+| libs | sqlite-libs | small databases inside programs; needs glibc | in the package | https://sources.debian.org |
+| libs | systemd-libs | asks for devices and services; needs libcap | in the package | https://sources.debian.org |
+| libs | util-linux-libs | knows disks and what is mounted; needs libselinux | in the package | https://sources.debian.org |
+| libs | wayland-libs | cursors and windows of Wayland; needs mesa | in the package | https://sources.debian.org |
+| libs | xkb-data | keyboard layouts of the world | in the package | https://sources.debian.org |
+| libs | xlibs | the small libraries of the X window system; needs glibc | in the package | https://sources.debian.org |
 | media | ffmpeg | plays, converts and records films and music (ffplay, ffmpeg), 21 MB to download; needs xorg | GPL 3 | `source/ffmpeg-7.1.1.tar.xz`, https://ffmpeg.org |
 | media | mpg123 | plays MP3 music, files and internet radio, in the terminal | LGPL 2.1 | `source/mpg123-1.32.10.tar.bz2`, https://www.mpg123.de |
 | media | mupdf | shows PDF files, e-books and comics; needs xorg | AGPL 3 | `source/mupdf-1.25.6-source.tar.gz`, https://mupdf.com |
+| media | obs | OBS Studio: records the screen and streams it, with sound, 60 MB to download; needs xorg, glibc, opengl, mesa. Records the whole screen (single windows not yet), encodes on the processor. Needs stor 2.0 | GPL 2 or later | `source/obs-studio-31.0.3.tar.gz`, the changes in `ports/obs/patch.py`, https://obsproject.com; libraries: Debian 13, https://sources.debian.org |
 | media | sox | cuts, mixes and converts sound files | GPL 2, LGPL 2.1 | `source/sox-14.4.2.tar.gz`, https://sox.sourceforge.net |
 | misc | chromium | the Chromium web browser, 217 MB to download and 480 MB installed; needs xorg and stor 1.7; plays sound. The ready-made build of Alpine Linux v3.25; the only change is in the C library beside it (`ports/chromium/muslfix.py`). Not made or endorsed by Google or Alpine. It runs as an ordinary user and inside Chromium's own sandbox. Everything is drawn by the processor | BSD-3-Clause; its libraries: see `share/licenses/chromium/README` in the package | https://www.chromium.org, https://gitlab.alpinelinux.org/alpine/aports |
 | misc | fastfetch | system information | MIT | https://github.com/fastfetch-cli/fastfetch |
@@ -73,10 +128,12 @@ stopkg installs only what you ask for. If a package needs another one, it tells 
 | misc | xeyes | a pair of eyes that follows the pointer; needs xorg | X11 licence | https://www.x.org |
 | net | curl | fetches anything from the internet, by address | curl licence (MIT-like) | https://curl.se |
 | net | dillo | a tiny, very fast web browser for simple pages; needs xorg | GPL 3 | `source/dillo-3.2.0.tar.gz`, https://dillo-browser.org, `source/fltk-1.3.10-source.tar.gz` |
+| net | discord | Discord: the real app, fetched from Discord on the first start; needs cups-libs, gtk3, libnotify, libpulse, nss, xorg. Needs stor 2.0. Discord itself is not in this package | Discord's own terms | https://discord.com |
 | net | iperf3 | measures how fast the network is | BSD | https://software.es.net/iperf/ |
 | net | links | browses the web in the terminal, with menus and tables | GPL 2 | `source/links-2.30.tar.bz2`, http://links.twibright.com |
 | net | lynx | the oldest web browser still in use, in the terminal | GPL 2 | `source/lynx2.9.2.tar.bz2`, https://lynx.invisible-island.net |
 | net | rsync | file copying | GPL-3.0-or-later | https://rsync.samba.org |
+| net | sharing | Share files with other computers: web page and network drive (WebDAV) | MIT |  |
 | net | socat | connects any two things that carry data: network, files, programs | GPL 2 | `source/socat-1.8.0.3.tar.gz`, http://www.dest-unreach.org/socat/ |
 | net | ssh | SSH server and client (Dropbear 2026.95, unchanged source) with stor's own login adapter and SFTP server (`ports/ssh`). `sshd` turns the server on, `sshd key <file.pub>` lets a key log in, `sshd off` turns it off. Starts by itself after a restart from stor 1.8.1 on | MIT style | https://matt.ucc.asn.au/dropbear/dropbear.html |
 | net | whois | tells whom an internet address belongs to | GPL 2 | `source/whois-5.5.23.tar.gz`, https://github.com/rfc1036/whois |
