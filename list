@@ -1,9 +1,9 @@
-stor-packages 2 1798390621 about 4a272a75f15500c5f0af4f6431496bc170f9cace298eff82f9744f5328d4ddc9 444755
-base|base|2.0rc5|2168051|4751360|d6d82a76e43e140482e5f16a5fa51019a69763bcf0d15c0022212f96483cf70b|kernel=2.0rc5|init, shell and stopkg
-base|kernel|2.0rc5|332086|665600|4225ef61508699040f655e018c5262d6b6fce4146ed912160d7a191df98d8209|base=2.0rc5|the stor kernel
+stor-packages 2 1798398437 about 3e4f34deb3d188d5ecda17efdabd31923221f557d32f9b4dcdc663ac6c13bd55 452542
+base|base|2.0|2168920|4751360|52455f1dd8294b72b02c9a95829e0c9f43528e564dd8d46becfad1ab36e3816e|kernel=2.0|init, shell and stopkg
+base|kernel|2.0|337232|675840|6ae2011f2f2dc60bf7ba15a0e762e8503a668a21b89c93b8b3fc7be76c532573|base=2.0|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
-desktop|stord|2.0rc5|4459938|6604800|b2f27b6391da4479755c692cc71b118acc27ad0660629563f34cc9fe0e4ccadd|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
-desktop|xorg|2.0rc5|810241|3522560|95e106e8fa10d31469a6b925d7a2c45d9760e2841628b1533ef603b04edefd49|-|the X window system: server (TinyX), fonts and startx
+desktop|stord|2.0|4469418|6615040|6b071e4dd2adb6d1c25693a7ad93c9d36530c09e4cf4e7eb49f07aae68e0f189|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
+desktop|xorg|2.0|813317|3522560|d96e7b895ab702b39d94876cfaeb47b25210b32f333b964079fb06309f605d69|-|the X window system: server (TinyX), fonts and startx
 dev|entr|5.7|41209|71680|3faf1f3b0cb7ceb4b48d25c3b7f081886d5010088e272f889553f8a6589f2991|-|runs a command whenever a file changes
 dev|git|2.49.0|3197036|6184960|0fb690a756d08e5243221ce28bedcc02f07e9ffb50b9ae76b20c49357e659a47|curl|keeps every version of your files and works with GitHub and others
 dev|jq|1.7.1|340986|808960|08046c0f4e2a316ff1e1c8266b42cc62eddcf688e38821de07a373209a69a0f0|-|picks apart and changes JSON data
@@ -30,6 +30,56 @@ games|prismlauncher|12.0.0-1|49644665|124262400|499de6b51e4a0922a30b822f5c0a0ac3
 games|sl|5.02|109180|204800|3d46160b89ad64df6769754d2efc08bd8f8fc942a778ff247934ad8078e8744b|-|a steam train, for everyone who types sl instead of ls
 games|stockfish|11|410736|983040|e6dbc4c6ef2080ed4255e7a36a547af0a1a9b4d767afdf30d06a7e642bc54dda|-|one of the strongest chess players there is; type: go movetime 1000
 games|vitetris|0.59.1|75076|133120|17989410498cfbf70f97ed8f79af67409a8749d52593f57981b0dd8c3124818a|-|falling blocks in the terminal, alone or for two
+libs|alsa-lib|1.2.14|465049|1187840|bedcca2ad2c706eb1d3d1104f562b8fe3aa0052e89c6ec45e7c1c34d4fecaf30|glibc|sound for programs
+libs|at-spi2|2.56.2|220215|716800|de213d5109eaed77cc683211e01f3ca25743409d9aba92bdc862b5e2c0499d91|dbus-libs glib2 xlibs|lets screen readers look into windows
+libs|avahi-libs|0.8|51269|143360|ceee7d9023f2602a168ae7f765241ac672e61855f3f09122416ce6848c8c29d6|dbus-libs|finds devices in the local network
+libs|brotli|1.1.0|88315|204800|ada54d3df6dce04f2e07c4514381fe39eedb5a8154a09efe4fc929176b666cef|glibc|unpacks what web servers send
+libs|bzip2-libs|1.0.8|33304|81920|c60c4374f1d677718fe14deecd3886a4ea394734a555fe1885da4d941af4d8c5|glibc|packs and unpacks .bz2
+libs|cairo|1.18.4|652743|1474560|83a9d806d1fb78bfddd5a52a512cb470baa98c28cfb544eed3968100eabc6eaa|fontconfig glib2 pixman xlibs|draws lines, shapes and text
+libs|cups-libs|2.4.10|280012|675840|96b91232d8ff17974a3b05c24896cca84a14a5f666733a3c93067fff5f2ebabe|avahi-libs gnutls krb5-libs|talks to printers
+libs|dbus-libs|1.16.2|157369|378880|e41ab382c21439b1c4b670b6e369a50ecd47d3ec4b9ad955e0985d95161475d2|systemd-libs|lets programs talk to each other
+libs|e2fsprogs-libs|1.47.2|11892|51200|c3bb05a227bfdf34524ecf1bebd1f3a3979989b8164cc042b318d024894dfa64|glibc|error texts other libraries use
+libs|fontconfig|2.15.0|144392|327680|f35ec87549fbdcb614055cd0ac12415be59c4c08537f9de5e9332b9b225c79be|fonts-dejavu freetype|finds the right font
+libs|fonts-dejavu|2.37|1142422|2160640|2833e066719ddc4e8a4e41249bb0d4ebf56c61a9e86570ad11be4ec3c5dc42a6|-|the DejaVu fonts
+libs|freetype|2.13.3|430948|880640|2b13d09955a9126da43490081901fd457e599bd8baec3e6a9b799a667b86e5be|brotli bzip2-libs libpng|draws letters from font files
+libs|fribidi|1.0.16|21003|133120|eeba20646205f6c097c328e65644d7ef63db7bb21b8329551290c1cd51860a76|glibc|text that runs from right to left
+libs|gdk-pixbuf|2.42.12|81965|204800|a1fc7e9cc02ff6ed9d76f60809711631e18d0662fc702bc1abf45e44a0f5fd02|glib2 libjpeg-turbo libpng shared-mime-info|loads pictures
+libs|glib2|2.84.4|1533721|3952640|15204cc4411bfd66a26acd66a81a5e89717967dc2f9f7bfddc1945eb9f4700da|util-linux-libs|the base of GTK programs
+libs|gmp|6.3.0|280948|583680|1673231cc6f88fab9962b35fb8c1cd2f64964e54e3487092ac63c029e15e8517|glibc|calculates with very large numbers
+libs|gnutls|3.8.9|1066946|2314240|8c25a7b1137a06dd017d2e64001d2115146656ceb6119d88b804a2e62b488253|libidn2 libtasn1 nettle p11-kit|encrypted connections
+libs|graphite2|1.3.14|79402|184320|a71a585ea41c84b0bd83d841886aad0fc4ac414c07e4a7074360c8e2cdeab8e2|glibc|fonts for complicated scripts
+libs|gtk3|3.24.49|3508944|9543680|441da1ca87691f0bf5e8eafc309c99dbc07e90c5ab0aff689262c86d509183eb|at-spi2 gdk-pixbuf libcloudproviders libepoxy libxkbcommon pango wayland-libs|windows, buttons and dialogs
+libs|harfbuzz|10.2.0|600555|1351680|d0cd2e00275e1823e9d7c86c4d3164ae8b74b2a1c6748322601cf589dbc98b97|freetype glib2 graphite2|puts letters together to words
+libs|keyutils-libs|1.6.3|7648|30720|8cab69a6a506d938fbf0dc2d1dc4ee083fd162fd67260bddb725dfe8dc1ce0da|glibc|keeps keys in the kernel
+libs|krb5-libs|1.21.3|628720|1740800|007fdab1af94e163c679cdffc6e0840951cb750d2c7830ca5912a4ea440607e5|e2fsprogs-libs keyutils-libs|sign-in in company networks
+libs|libcap|2.75|21637|61440|8013716d41001f39c0d46fe39b4a687ed4b620e9e6b1ddc1d9dbaefb09b0e7ba|glibc|rights of programs
+libs|libcloudproviders|0.3.6|32489|102400|70a4d639de52a38d1c7f8cbffe4b3267ba96c95e2e5b6eeb0f35035eb6076395|glib2|cloud folders in file dialogs
+libs|libdatrie|0.2.13|14658|40960|e1a9de7ec05526db3ad7d7f16e520fce9dde7c70a1ef0899fa99eae7d28c67a4|glibc|word lists, for libthai
+libs|libepoxy|1.5.10|259873|1259520|a3263dcaba7cdc3c3b90ca27c8f005c9020128ebcd3f56ea9bc19e97a06f126c|glibc|finds the functions of OpenGL
+libs|libidn2|2.3.8|106933|215040|36b2035990a005dbd40693b4345777079fea73eafa05702b7e6c3ee00e4de118|libunistring|web addresses with special letters
+libs|libjpeg-turbo|2.1.5|160453|665600|5d0101b52525e94eea7b7531ecf33fd6bfcbbfe202a37ef78d6977dff53f49b0|glibc|loads and saves JPEG pictures
+libs|libnotify|0.8.6|19436|61440|0ff26994702084cc0380427bfeeb8144245f8cf1be164aeb25997f28077549e9|gdk-pixbuf|sends notifications
+libs|libpng|1.6.48|115037|256000|fbfd78a46096f922a4c96e0a48ac66a3c3777e02820510e9ef174f10ce3f16f9|glibc|loads and saves PNG pictures
+libs|libpulse|1.0|10271|30720|41095e0e10db4a2a3736f68809490f1aef162bf0ea3691b3e946bef10f42edcf|alsa-lib|PulseAudio programs play and record through stor
+libs|libselinux|3.8.1|92746|215040|db8e10f50fc15a9b258f4a0fd8dea3de6b6909c91f4a7aa9caea2ae027801738|pcre2|asks for security labels
+libs|libtasn1|4.20.0|41113|102400|9ca5e1be19a3d8fddffd6e1642beaa23d7f2da40d0950ba603b57f6f4c3859a5|glibc|reads certificates
+libs|libthai|0.1.29|17328|51200|5a1a82053f2f6001b8ab7386bd22d63e54a3fdb981d64af05ce2e84921ec0901|libdatrie|Thai text
+libs|libunistring|1.3|799825|2109440|7c99f2f75d0cd32c046e1f5f4594b8ced7195192bc09b07c5d9c8ad01bbb7406|glibc|works with Unicode text
+libs|libxkbcommon|1.7.0|134101|317440|4028ee19f2f900f7c7920ceb6a2657fd14f133d00310f388ef99e28fa3f7a0de|glibc xkb-data|keyboard layouts
+libs|nettle|3.10.1|370931|706560|93e2f8802f2920009cb2ed874972e418641d515ef065a9c103c38c9bd30f13f5|gmp|encryption, for GnuTLS
+libs|nspr|4.36|126387|307200|da8632542127ca0cb2d1bca1b572e45fedb48cb7d240c39068140efd1d157712|glibc|the base of NSS
+libs|nss|3.110|1471702|3870720|7bd89851723ff88bd0f4f19242da4e0262ea366b02c89db55c2374c6c9fc948e|nspr sqlite-libs|certificates and encryption, from Mozilla
+libs|p11-kit|0.25.5|382725|1730560|531ef7d8dc75e688b639ed076bc6c6e39158d983ea7f157d4c47dd981c824157|glibc|access to certificates and keys
+libs|pango|1.56.3|278417|706560|3b3e6de7a0ecc9c7a3044a2e77e5a8a2e6f3844476de0c760b7171f038879a61|cairo fribidi harfbuzz libthai|lays out text
+libs|pcre2|10.46|280490|727040|2f5815baac34f81fdf2c41d998acaf6a4426e6e613e4cf50767cd2eb691a5080|glibc|searches text by patterns
+libs|pixman|0.44.0|300844|716800|c992eb475c1daee9b97abf222929c0476678e6dd0507b354a9bc818fa0ecf069|glibc|mixes pictures, for cairo
+libs|shared-mime-info|2.4|33635|153600|4a5ef85aeebd2eb47091384dbe5e920a02c67ed826fce30583002717762f1736|-|tells what kind of file something is
+libs|sqlite-libs|3.46.1|784171|1576960|b2511fa8a2c959ca6a1a1561c1d4a641d25ef054c8558626810244f6378522ef|glibc|small databases inside programs
+libs|systemd-libs|257.13|595909|1443840|52a2f0d909fb4cddffcc3a10f7a83112e4373272e79b5b9e789696ed1ce78f54|libcap|asks for devices and services
+libs|util-linux-libs|2.41.5|407271|972800|2a4d65a6798041ff0965f2bf29200669ccedca6c4dd6d248cb8a5ac027c738bc|libselinux|knows disks and what is mounted
+libs|wayland-libs|1.23.1|11693|61440|b80574740735904da97ebef64a0ede519c280e3767558db5ae75c12c000ec041|mesa|cursors and windows of Wayland
+libs|xkb-data|2.42|528572|3491840|1d22783a4a4e401c3eabdb3becb4a81dde4d0578f4f278381f611863b956d7ca|-|keyboard layouts of the world
+libs|xlibs|1.0|145112|491520|c6c81efb4d29067d4e076f90287ec1131152aaa8400611514d622137fab970a2|glibc|the small libraries of the X window system
 media|ffmpeg|7.1.1|21181218|45240320|6475c1578527087b5f3cff224fe874a99e19bc3252acfc122b3db5dc1ae83fdb|xorg|plays, converts and records films and music (ffplay, ffmpeg)
 media|mpg123|1.32.10|271923|552960|f3c7963eeeb9a723cce0d5ec927efbe342c0fcf25bfcaac938ca1e9d0050a970|-|plays MP3 music, files and internet radio, in the terminal
 media|mupdf|1.25.6|4064402|7372800|30293b32ff68ebab418680898849e875c205a997dc74b90da554e4c69b2b0c71|xorg|shows PDF files, e-books and comics
@@ -43,11 +93,12 @@ misc|xclock|1.1.1|888964|1464320|46a656e54dc0c032eea942eba97c27c22142204131b47c6
 misc|xeyes|1.3.0|843847|1372160|dc36a40da5cfb0965fff2c0b8fa3ced29694e2532e4c15aede33b5ba1f63bc2b|xorg|a pair of eyes that follows the pointer
 net|curl|8.13.0|827819|1617920|cb7af89d7bf66fd974d0fa746cb79ffa5b2ad2bfc639103d3347878eaa4c9680|-|fetches anything from the internet, by address
 net|dillo|3.2.0|3336886|5847040|4ba0beb31840dd4a0fe355fa5259f7514ee2c342fbad180309ba60ff1fac1130|xorg|a tiny, very fast web browser for simple pages
+net|discord|1.0|815984|1290240|14bfd1640692a797ae3c5963213ba62080a8aca55370d722ec99c5cc03e25cac|cups-libs gtk3 libnotify libpulse nss xorg|Discord: the real app, fetched from Discord on the first start
 net|iperf3|3.18|113097|225280|81bb985f4cd85068ce0f838b442710322d03a9f64b16074cede7fed4a917463f|-|measures how fast the network is
 net|links|2.30|1002181|2181120|03404d7856c7f83b25062e1748d298d43bb142cbdd89f7d6f355d37c11682777|-|browses the web in the terminal, with menus and tables
 net|lynx|2.9.2|1356910|2723840|e3de545ac5a87d04ff41bb8ef21dd78694a8d05324fd19230b9722bf652510fc|-|the oldest web browser still in use, in the terminal
 net|rsync|3.4.1|423272|696320|624fb0a7a892bf9f71548b488207f62b8f647fb9d497e8aa66232f7efda54bc0|-|fast copying and mirroring of files, also over the network
-net|sharing|2.0rc5|51278|92160|7f6aafc102fdf3d6f0bf9b583a61e9d933dc54bdf3bdc08b5bb84e4894e64720|-|Share files with other computers: web page and network drive (WebDAV)
+net|sharing|2.0|51278|92160|7f6aafc102fdf3d6f0bf9b583a61e9d933dc54bdf3bdc08b5bb84e4894e64720|-|Share files with other computers: web page and network drive (WebDAV)
 net|socat|1.8.0.3|183076|389120|4c630c09b0290aab645353d156327878c50091de362970154c632146dd5bdfd0|-|connects any two things that carry data: network, files, programs
 net|ssh|2026.95|583372|1116160|d72a7dbdb2bc8b2559cc0ac7e75c3e2d4d2641aa4ce53ac6966ea4a2e20c028e|-|SSH: log in from another computer and copy files (Dropbear). Turn it on with: sshd
 net|whois|5.5.23|81480|163840|fd82126644b26394fc9da91bb1f9e2d4ce7928077f73949817f663a0c71575d1|-|tells whom an internet address belongs to
