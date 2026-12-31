@@ -1,9 +1,9 @@
-stor-packages 2 1798727374 about eb706ee71515cdd400bd201557fe144e4afab8b2af435fdc01c4259787fc5ae7 465096
-base|base|2.0.1rc2|2168929|4751360|ce5eae5749414bd9924c44e4aec5cb4007a31d46faca0cfc2db1a25971a0b227|kernel=2.0.1rc2|init, shell and stopkg
-base|kernel|2.0.1rc2|342602|686080|3798fa19f7d53b4cf97a5f993fec27a2c9a3511f206886d23b285ba27fe34928|base=2.0.1rc2|the stor kernel
+stor-packages 2 1798736902 about eb706ee71515cdd400bd201557fe144e4afab8b2af435fdc01c4259787fc5ae7 465096
+base|base|2.1rc1|2174085|4761600|25e1b34a5f263c05355183427db9558914d45dbda949ba26405e377da21f441c|kernel=2.1rc1|init, shell and stopkg
+base|kernel|2.1rc1|359431|727040|1b7f63eea52ca274e2fb88c63d831e2d175056f1d8f7c7efce9113d000801509|base=2.1rc1|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
-desktop|stord|2.0.1rc1|4533665|6748160|2601f43e3de0c5296d6f4341763b0bf44709042f155bf1b2747c013cfc7d8fb0|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
-desktop|xorg|2.0.1rc1|813371|3522560|e837d60675854727072c45e86c0c826682aa332e890d9bce6f29b4841085ad3c|-|the X window system: server (TinyX), fonts and startx
+desktop|stord|2.1rc1|4554363|6778880|41e0135461c873ff8b2014abcb1ed8df50721cc38c000b87179e6555c8a10c13|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
+desktop|xorg|2.1rc1|816365|3532800|facdb38f9dab20feba623b7e744981d1d673524de556f5e2a8a4d83fdf1916bf|-|the X window system: server (TinyX), fonts and startx
 dev|entr|5.7|41209|71680|3faf1f3b0cb7ceb4b48d25c3b7f081886d5010088e272f889553f8a6589f2991|-|runs a command whenever a file changes
 dev|git|2.49.0|3197036|6184960|0fb690a756d08e5243221ce28bedcc02f07e9ffb50b9ae76b20c49357e659a47|curl|keeps every version of your files and works with GitHub and others
 dev|jq|1.7.1|340986|808960|08046c0f4e2a316ff1e1c8266b42cc62eddcf688e38821de07a373209a69a0f0|-|picks apart and changes JSON data
@@ -12,8 +12,8 @@ dev|make|4.4.1|222923|419840|13bbc51d27b679dae66b52eb8785e9a2cfdb3322b6000cde60f
 dev|python|3.13.3|10077213|30433280|80c1e041ded3a8298d88bd6642686d3458f46967c4455d91091d4234e3664912|-|the programming language, with its whole library
 dev|sqlite|3.49.1|694844|1259520|d51b868560f16b37a6089c9dcb87148fe72b640bb4613fa9096f34f2931bb839|-|a complete database in one small program and one file
 dev|tcc|0.9.27|902612|3573760|2fde82b636c5a8f01e2fd2e26f60367f029720b711270d9275ef3a95ab9ed489|-|a tiny, very fast C compiler, with a C library
-drivers|advancedstor|0.2.1|124787|481280|31a88dc0556c67bd6212df42e334fc911a73ad81f0de1413b236dce761a5d443|-|stor's own graphics driver for AMD Renoir and Lucienne: OpenGL on the graphics chip, needs stor 1.9 and mesa
-drivers|mesa-musl|26.3.2|14503872|45578240|949b2095d424b42021bf22bc84c11b50d9b9443c4aae8528e2052a7aa3bd50e4|chromium libelf-musl libxshmfence-musl spirv-tools-musl|Mesa for Chromium: draws on the graphics chip; needs a driver, see chromium-gpu
+drivers|advancedstor|0.4|137280|501760|b44c0aacbcf4f66b260c8b6296edbbf566a41beb7121f640326fbb4218d36da4|-|stor's own graphics driver for AMD Ryzen 2000 to 5000 processors; tried with Lucienne
+drivers|mesa-musl|26.3.2-2|14511276|45578240|b3690d0b4396e9ccc908167d9efc67f239888337bb476175fa4a730f5c5a1724|chromium libelf-musl libxshmfence-musl spirv-tools-musl|Mesa for Chromium: draws on the graphics chip; needs a driver, see chromium-gpu
 drivers|mesa|25.0.7|65722550|201922560|53d2bbd79d8b84946f76bc812a7e4436a77502756ca7cf5dee12c1c0770c4faa|glibc opengl|draws OpenGL on the processor (llvmpipe)
 editors|hexedit|1.6|128256|235520|f4a748455bd1eebc3fd12b1caf41c3253b0b12361c1396e71182d5efdf498947|-|looks at and changes the bytes of a file
 editors|joe|4.6|510220|1474560|b7ef409d1dd65a340e66487dc09d733ee52b060c18734083279addfa32202c53|-|a text editor that knows the keys of WordStar and others
@@ -119,7 +119,7 @@ system|less|668|204847|409600|8caa1cf67e613c47eab1402cd0396249e27ff61b79b9cbd75b
 system|lz4|1.10.0|123712|245760|ed8fd860dfbf8437871c5cf404e210a03dc6022094fa4c971c14d2205aa1214f|-|packs and unpacks faster than anything else
 system|ncdu|1.22|157852|296960|ee5c37342c42724a1078d502fdb5cffe5dfa30caa65135cf41f286d0c0bfe8ae|-|shows what takes up the space on the disk
 system|nnn|5.1|201989|368640|8fdc7d41cdd5190de2a84c56e0ffa252810fe5ab69517279aef5a7a96f862ace|-|a tiny, very fast file manager for the terminal
-system|opengl|1.7.0-2|322944|1669120|81ffec9826595b724762e62cfc10150d2a65f2f8f3614161df4ea8ba937f370a|glibc|OpenGL for programs: libGL, libEGL and GLX
+system|opengl|1.7.0-3|336316|1689600|e3e18b4833d66d0c0d22035e367c57a115954a3e537769464da9add845cf515d|glibc|OpenGL for programs: libGL, libEGL and GLX
 system|pv|1.9.31|91847|184320|2e278ffca42385d982ced8bfd7e619c6c8dc8c44fa17b201666741de506cf4a1|-|shows how fast data runs through a pipe
 system|tmux|3.5a|483073|1024000|d0b4800b279092a5e29cdf0a838e10e1b5abca811d1b967bb68ca347043c8f57|-|several terminals in one, and they go on running when you leave
 system|tree|2.2.1|75071|143360|7ed0976cd0f329920f9d79e6e65837d45ebe4a6568597ba939c632393d057f03|-|draws folders and what is in them as a tree

@@ -1,8 +1,18 @@
 # stor-packages: edge
 
-**This is the edge branch, for test versions. Now: stor 2.0.1 rc2.**
+**This is the edge branch, for test versions. Now: stor 2.1 rc1.**
 
-New in it: the graphics chip can draw Chromium too (package `chromium-gpu`), the desktop waits much less for the graphics chip while a game or a recording uses it, exact timers for several programs at once, and a fix for the short hiccup that a Wi-Fi stick caused once a second. From rc1: a new scheduler, a file window in Chromium and Discord to upload and save, GIFs and videos in Discord, and one clipboard for all programs.
+New in it:
+
+- **Sleep**: close the lid, choose Sleep in the start menu, or type `powerd sleep`. Any key, a mouse button, the power button or the lid wakes the computer. It is a light sleep: programs stand still, the screen is black and the processors rest, but it needs more power than the sleep of Windows. With another monitor in use, a closed lid means nothing.
+- **Lock screen**: Windows key + L, or by itself after some minutes (Settings, Look).
+- **Crash reports**: when a program crashes or stor stops, the desktop says so, and a report is in `/stor/log/crash`. Nothing is sent anywhere.
+- **Calls** in Chromium and Discord (WebRTC). There is no driver for cameras yet.
+- **Pictures without detours**: with `advancedstor`, what a game or Chromium draws goes from the graphics chip straight to the monitor, changed between two pictures, with a pointer that the chip draws. The driver first proves on your monitor that this works, and leaves it off otherwise.
+- **More hardware, not tried by anybody yet**: AMD graphics of Cezanne, Barcelo, Raven and Picasso, and Wi-Fi sticks with RTL8188CU and RTL8192CU. They need program files from AMD and Realtek that are not in this version.
+
+From 2.0.1: Chromium draws on the graphics chip (package `chromium-gpu`), a new scheduler with exact timers, a file window in Chromium and Discord to upload and save, and one clipboard for all programs.
+
 
 Packages for **stor**, a small OS written from scratch. Its package manager `stopkg` downloads them from here:
 
@@ -17,7 +27,7 @@ stopkg -up -ins            the same, and install them right away (stor 1.5 and l
 There are two branches:
 
 - **main**: finished versions. Now: **stor 2.0**.
-- **edge**: test versions of the next stor. Now: **stor 2.0.1 rc2**.
+- **edge**: test versions of the next stor. Now: **stor 2.1 rc1**.
 
 `stopkg -branch edge` and `stopkg -branch main` choose one.
 
