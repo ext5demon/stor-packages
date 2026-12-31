@@ -1,8 +1,8 @@
 # stor-packages: edge
 
-**This is the edge branch, for test versions. Now: stor 2.0.1 rc1.**
+**This is the edge branch, for test versions. Now: stor 2.0.1 rc2.**
 
-New in it: a new scheduler and exact timers (programs, sound and input wait much less for each other), a file window in Chromium and Discord to upload and save, GIFs and videos in Discord, one clipboard for all programs that keeps text, pictures and files after the program is closed, and less work for what is hidden on the screen.
+New in it: the graphics chip can draw Chromium too (package `chromium-gpu`), the desktop waits much less for the graphics chip while a game or a recording uses it, exact timers for several programs at once, and a fix for the short hiccup that a Wi-Fi stick caused once a second. From rc1: a new scheduler, a file window in Chromium and Discord to upload and save, GIFs and videos in Discord, and one clipboard for all programs.
 
 Packages for **stor**, a small OS written from scratch. Its package manager `stopkg` downloads them from here:
 
@@ -17,7 +17,7 @@ stopkg -up -ins            the same, and install them right away (stor 1.5 and l
 There are two branches:
 
 - **main**: finished versions. Now: **stor 2.0**.
-- **edge**: test versions of the next stor. Now: **stor 2.0.1 rc1**.
+- **edge**: test versions of the next stor. Now: **stor 2.0.1 rc2**.
 
 `stopkg -branch edge` and `stopkg -branch main` choose one.
 
@@ -34,7 +34,7 @@ File sharing is a package of its own from 2.0 on. If you use it: `stopkg -get sh
 
 ### Dependencies
 
-If a package needs others, stopkg tells you which. If it needs more than 10, stopkg gets and installs them by itself; the Store of the desktop always does. Libraries are packages of their own, in `libs/`: unchanged files of Debian 13.
+If a package needs others, stopkg tells you which. If it needs more than 10, stopkg gets and installs them by itself; the Store of the desktop always does. Libraries are packages of their own, in `libs/`: unchanged files of Debian 13, and of Alpine Linux for Chromium (`-musl`).
 
 | folder | package | what it is | licence | original source |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ If a package needs others, stopkg tells you which. If it needs more than 10, sto
 | dev | tcc | a tiny, very fast C compiler, with a C library | LGPL 2.1 | `source/tcc-0.9.27.tar.bz2`, https://bellard.org/tcc/ |
 | drivers | advancedstor | stor's own graphics driver for AMD Renoir and Lucienne (Ryzen 4000/5000 laptops): OpenGL on the graphics chip, with the `mesa` package. 3D starts by itself when the computer starts; `advancedstor off` stops it and keeps it off, `advancedstor on` turns it on again, `advancedstor` describes the chip. Needs stor 1.9, opengl 1.7.0-2 and mesa | register names: AMD, MIT; `renoir_*.bin`: AMD's firmware, unchanged, see `LICENSE.amdgpu` | `source/ports.zip`, https://gitlab.com/kernel-firmware/linux-firmware |
 | drivers | mesa | Mesa 25.0: OpenGL 4.6, drawn by the graphics chip where `advancedstor` runs, otherwise by the processor (llvmpipe), 66 MB to download; needs glibc and opengl | MIT; LLVM: Apache-2.0 with exception; all texts in `share/licenses/mesa` | Debian 13, https://sources.debian.org/src/mesa/ |
+| drivers | mesa-musl | Mesa for Chromium: draws on the graphics chip; needs a driver, see chromium-gpu, 15 MB to download; needs chromium, libelf-musl, libxshmfence-musl, spirv-tools-musl. Alpine Linux v3.25; what is changed is in `ports/mesa-musl` | MIT | https://mesa3d.org |
 | editors | hexedit | looks at and changes the bytes of a file | GPL 2 | `source/hexedit-1.6.tar.gz`, https://rigaux.org/hexedit.html |
 | editors | joe | a text editor that knows the keys of WordStar and others | GPL 2 | `source/joe-4.6.tar.gz`, https://joe-editor.sourceforge.io |
 | editors | mg | Emacs, but tiny | public domain | https://github.com/troglobit/mg |
@@ -94,6 +95,7 @@ If a package needs others, stopkg tells you which. If it needs more than 10, sto
 | libs | libcap | rights of programs; needs glibc | in the package | https://sources.debian.org |
 | libs | libcloudproviders | cloud folders in file dialogs; needs glib2 | in the package | https://sources.debian.org |
 | libs | libdatrie | word lists, for libthai; needs glibc | in the package | https://sources.debian.org |
+| libs | libelf-musl | reads program files, for Mesa (musl); needs chromium | in the package | Alpine Linux v3.25, https://gitlab.alpinelinux.org/alpine/aports |
 | libs | libepoxy | finds the functions of OpenGL; needs glibc | in the package | https://sources.debian.org |
 | libs | libidn2 | web addresses with special letters; needs libunistring | in the package | https://sources.debian.org |
 | libs | libjpeg-turbo | loads and saves JPEG pictures; needs glibc | in the package | https://sources.debian.org |
@@ -105,6 +107,7 @@ If a package needs others, stopkg tells you which. If it needs more than 10, sto
 | libs | libthai | Thai text; needs libdatrie | in the package | https://sources.debian.org |
 | libs | libunistring | works with Unicode text; needs glibc | in the package | https://sources.debian.org |
 | libs | libxkbcommon | keyboard layouts; needs glibc, xkb-data | in the package | https://sources.debian.org |
+| libs | libxshmfence-musl | tells programs when a picture is ready (musl); needs chromium | in the package | Alpine Linux v3.25, https://gitlab.alpinelinux.org/alpine/aports |
 | libs | nettle | encryption, for GnuTLS; needs gmp | in the package | https://sources.debian.org |
 | libs | nspr | the base of NSS; needs glibc | in the package | https://sources.debian.org |
 | libs | nss | certificates and encryption, from Mozilla; needs nspr, sqlite-libs | in the package | https://sources.debian.org |
@@ -113,6 +116,7 @@ If a package needs others, stopkg tells you which. If it needs more than 10, sto
 | libs | pcre2 | searches text by patterns; needs glibc | in the package | https://sources.debian.org |
 | libs | pixman | mixes pictures, for cairo; needs glibc | in the package | https://sources.debian.org |
 | libs | shared-mime-info | tells what kind of file something is | in the package | https://sources.debian.org |
+| libs | spirv-tools-musl | reads programs for graphics chips (musl); needs chromium | in the package | Alpine Linux v3.25, https://gitlab.alpinelinux.org/alpine/aports |
 | libs | sqlite-libs | small databases inside programs; needs glibc | in the package | https://sources.debian.org |
 | libs | systemd-libs | asks for devices and services; needs libcap | in the package | https://sources.debian.org |
 | libs | util-linux-libs | knows disks and what is mounted; needs libselinux | in the package | https://sources.debian.org |
@@ -125,6 +129,7 @@ If a package needs others, stopkg tells you which. If it needs more than 10, sto
 | media | obs | OBS Studio: records the screen and streams it, with sound, 60 MB to download; needs xorg, glibc, opengl, mesa. Records the whole screen (single windows not yet), encodes on the processor. Needs stor 2.0 | GPL 2 or later | `source/obs-studio-31.0.3.tar.gz`, the changes in `ports/obs/patch.py`, https://obsproject.com; libraries: Debian 13, https://sources.debian.org |
 | media | sox | cuts, mixes and converts sound files | GPL 2, LGPL 2.1 | `source/sox-14.4.2.tar.gz`, https://sox.sourceforge.net |
 | misc | chromium | the Chromium web browser, 217 MB to download and 480 MB installed; needs xorg and stor 1.7; plays sound. The ready-made build of Alpine Linux v3.25; the only change is in the C library beside it (`ports/chromium/muslfix.py`). Not made or endorsed by Google or Alpine. It runs as an ordinary user and inside Chromium's own sandbox. Everything is drawn by the processor | BSD-3-Clause; its libraries: see `share/licenses/chromium/README` in the package | https://www.chromium.org, https://gitlab.alpinelinux.org/alpine/aports |
+| misc | chromium-gpu | draws Chromium on the graphics chip instead of the processor; needs stor 2.0.1; needs chromium, advancedstor, mesa-musl. Without a chip that `advancedstor` knows, Chromium draws as before | MIT |  |
 | misc | fastfetch | system information | MIT | https://github.com/fastfetch-cli/fastfetch |
 | misc | storcord | an unofficial Discord client for the desktop (text chat, pictures, files; no voice); needs xorg. Not made or endorsed by Discord, whose rules do not allow unofficial clients | emoji: Twemoji, CC-BY 4.0; Noto Sans: OFL; BearSSL: MIT | `source/ports.zip`, https://bearssl.org |
 | misc | xcalc | a pocket calculator with scientific keys; needs xorg | X11 licence | https://www.x.org |

@@ -1,6 +1,6 @@
-stor-packages 2 1798408581 about 3e4f34deb3d188d5ecda17efdabd31923221f557d32f9b4dcdc663ac6c13bd55 452542
-base|base|2.0.1rc1|2168940|4751360|674d715b31f1b94ac50e4939bb0b6c36de5671528d0305b098856a77d8fd337a|kernel=2.0.1rc1|init, shell and stopkg
-base|kernel|2.0.1rc1|340952|686080|3107354a100f78a6b24559f5f964e3d45b7db0b007df7c909b0d63370ba81c1f|base=2.0.1rc1|the stor kernel
+stor-packages 2 1798727374 about eb706ee71515cdd400bd201557fe144e4afab8b2af435fdc01c4259787fc5ae7 465096
+base|base|2.0.1rc2|2168929|4751360|ce5eae5749414bd9924c44e4aec5cb4007a31d46faca0cfc2db1a25971a0b227|kernel=2.0.1rc2|init, shell and stopkg
+base|kernel|2.0.1rc2|342602|686080|3798fa19f7d53b4cf97a5f993fec27a2c9a3511f206886d23b285ba27fe34928|base=2.0.1rc2|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
 desktop|stord|2.0.1rc1|4533665|6748160|2601f43e3de0c5296d6f4341763b0bf44709042f155bf1b2747c013cfc7d8fb0|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
 desktop|xorg|2.0.1rc1|813371|3522560|e837d60675854727072c45e86c0c826682aa332e890d9bce6f29b4841085ad3c|-|the X window system: server (TinyX), fonts and startx
@@ -13,6 +13,7 @@ dev|python|3.13.3|10077213|30433280|80c1e041ded3a8298d88bd6642686d3458f46967c445
 dev|sqlite|3.49.1|694844|1259520|d51b868560f16b37a6089c9dcb87148fe72b640bb4613fa9096f34f2931bb839|-|a complete database in one small program and one file
 dev|tcc|0.9.27|902612|3573760|2fde82b636c5a8f01e2fd2e26f60367f029720b711270d9275ef3a95ab9ed489|-|a tiny, very fast C compiler, with a C library
 drivers|advancedstor|0.2.1|124787|481280|31a88dc0556c67bd6212df42e334fc911a73ad81f0de1413b236dce761a5d443|-|stor's own graphics driver for AMD Renoir and Lucienne: OpenGL on the graphics chip, needs stor 1.9 and mesa
+drivers|mesa-musl|26.3.2|14503872|45578240|949b2095d424b42021bf22bc84c11b50d9b9443c4aae8528e2052a7aa3bd50e4|chromium libelf-musl libxshmfence-musl spirv-tools-musl|Mesa for Chromium: draws on the graphics chip; needs a driver, see chromium-gpu
 drivers|mesa|25.0.7|65722550|201922560|53d2bbd79d8b84946f76bc812a7e4436a77502756ca7cf5dee12c1c0770c4faa|glibc opengl|draws OpenGL on the processor (llvmpipe)
 editors|hexedit|1.6|128256|235520|f4a748455bd1eebc3fd12b1caf41c3253b0b12361c1396e71182d5efdf498947|-|looks at and changes the bytes of a file
 editors|joe|4.6|510220|1474560|b7ef409d1dd65a340e66487dc09d733ee52b060c18734083279addfa32202c53|-|a text editor that knows the keys of WordStar and others
@@ -55,6 +56,7 @@ libs|krb5-libs|1.21.3|628720|1740800|007fdab1af94e163c679cdffc6e0840951cb750d2c7
 libs|libcap|2.75|21637|61440|8013716d41001f39c0d46fe39b4a687ed4b620e9e6b1ddc1d9dbaefb09b0e7ba|glibc|rights of programs
 libs|libcloudproviders|0.3.6|32489|102400|70a4d639de52a38d1c7f8cbffe4b3267ba96c95e2e5b6eeb0f35035eb6076395|glib2|cloud folders in file dialogs
 libs|libdatrie|0.2.13|14658|40960|e1a9de7ec05526db3ad7d7f16e520fce9dde7c70a1ef0899fa99eae7d28c67a4|glibc|word lists, for libthai
+libs|libelf-musl|0.195|61534|163840|7bdaf7fc7513c6ccf7a801ef9f0530cd9e157b7bd0a9e7393d9b23972c86c2a8|chromium|reads program files, for Mesa (musl)
 libs|libepoxy|1.5.10|259873|1259520|a3263dcaba7cdc3c3b90ca27c8f005c9020128ebcd3f56ea9bc19e97a06f126c|glibc|finds the functions of OpenGL
 libs|libidn2|2.3.8|106933|215040|36b2035990a005dbd40693b4345777079fea73eafa05702b7e6c3ee00e4de118|libunistring|web addresses with special letters
 libs|libjpeg-turbo|2.1.5|160453|665600|5d0101b52525e94eea7b7531ecf33fd6bfcbbfe202a37ef78d6977dff53f49b0|glibc|loads and saves JPEG pictures
@@ -66,6 +68,7 @@ libs|libtasn1|4.20.0|41113|102400|9ca5e1be19a3d8fddffd6e1642beaa23d7f2da40d0950b
 libs|libthai|0.1.29|17328|51200|5a1a82053f2f6001b8ab7386bd22d63e54a3fdb981d64af05ce2e84921ec0901|libdatrie|Thai text
 libs|libunistring|1.3|799825|2109440|7c99f2f75d0cd32c046e1f5f4594b8ced7195192bc09b07c5d9c8ad01bbb7406|glibc|works with Unicode text
 libs|libxkbcommon|1.7.0|134101|317440|4028ee19f2f900f7c7920ceb6a2657fd14f133d00310f388ef99e28fa3f7a0de|glibc xkb-data|keyboard layouts
+libs|libxshmfence-musl|1.3.3|3265|20480|9c7bbaf8f8e649d1a1e31c0a4bddc73710778b865d6dd714f213e4cf7fe3b97a|chromium|tells programs when a picture is ready (musl)
 libs|nettle|3.10.1|370931|706560|93e2f8802f2920009cb2ed874972e418641d515ef065a9c103c38c9bd30f13f5|gmp|encryption, for GnuTLS
 libs|nspr|4.36|126387|307200|da8632542127ca0cb2d1bca1b572e45fedb48cb7d240c39068140efd1d157712|glibc|the base of NSS
 libs|nss|3.110|1471702|3870720|7bd89851723ff88bd0f4f19242da4e0262ea366b02c89db55c2374c6c9fc948e|nspr sqlite-libs|certificates and encryption, from Mozilla
@@ -74,6 +77,7 @@ libs|pango|1.56.3|278417|706560|3b3e6de7a0ecc9c7a3044a2e77e5a8a2e6f3844476de0c76
 libs|pcre2|10.46|280490|727040|2f5815baac34f81fdf2c41d998acaf6a4426e6e613e4cf50767cd2eb691a5080|glibc|searches text by patterns
 libs|pixman|0.44.0|300844|716800|c992eb475c1daee9b97abf222929c0476678e6dd0507b354a9bc818fa0ecf069|glibc|mixes pictures, for cairo
 libs|shared-mime-info|2.4|33635|153600|4a5ef85aeebd2eb47091384dbe5e920a02c67ed826fce30583002717762f1736|-|tells what kind of file something is
+libs|spirv-tools-musl|1.4.357.0|466035|1320960|26daba4081216634fa6cdc5c0911886c8ec5469ec9d6a58a1d921eba3e962f80|chromium|reads programs for graphics chips (musl)
 libs|sqlite-libs|3.46.1|784171|1576960|b2511fa8a2c959ca6a1a1561c1d4a641d25ef054c8558626810244f6378522ef|glibc|small databases inside programs
 libs|systemd-libs|257.13|595909|1443840|52a2f0d909fb4cddffcc3a10f7a83112e4373272e79b5b9e789696ed1ce78f54|libcap|asks for devices and services
 libs|util-linux-libs|2.41.5|407271|972800|2a4d65a6798041ff0965f2bf29200669ccedca6c4dd6d248cb8a5ac027c738bc|libselinux|knows disks and what is mounted
@@ -85,6 +89,7 @@ media|mpg123|1.32.10|271923|552960|f3c7963eeeb9a723cce0d5ec927efbe342c0fcf25bfca
 media|mupdf|1.25.6|4064402|7372800|30293b32ff68ebab418680898849e875c205a997dc74b90da554e4c69b2b0c71|xorg|shows PDF files, e-books and comics
 media|obs|31.0.3|60317717|152401920|b2a611f6a16855af23c007a7895320c57381a9b0380c36730a5a181c967564c2|xorg glibc opengl mesa|OBS Studio: records the screen and streams it, with sound
 media|sox|14.4.2|298330|583680|a1ceb0b0f882ddbaf492e3653756ea3b268d05f601e0073563d2dbabb23706b5|-|cuts, mixes and converts sound files
+misc|chromium-gpu|1.0|40745|71680|2ac152baac811da9b17d8ffb8ce84b62f8b2e387838f505ef42bc8aeed644f1a|chromium advancedstor mesa-musl|draws Chromium on the graphics chip instead of the processor; needs stor 2.0.1
 misc|chromium|159.0.8154.58-3|216582077|493342720|276a59b6c47ef2cfd42a940757f20b3682ff8a0dd69a41ae18a50f3260b59c65|xorg|the Chromium web browser, now with sound; needs stor 1.7. In the desktop menu, or type browser
 misc|fastfetch|2.47.0-1|518258|1402880|da60cdcb4bce9bb895c6bb531a67e038909dd2fc0786314f750e0d2d36fdbe0e|-|system information next to the stor whale
 misc|storcord|1.0|2710058|3880960|9c16ce0bd4cb2d8c394a74fa193ea45114702d516d61e9ed7cb052dd581f30dd|xorg|an unofficial Discord client for the desktop
