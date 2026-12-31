@@ -1,8 +1,8 @@
-stor-packages 2 1798736902 about eb706ee71515cdd400bd201557fe144e4afab8b2af435fdc01c4259787fc5ae7 465096
-base|base|2.1rc1|2174085|4761600|25e1b34a5f263c05355183427db9558914d45dbda949ba26405e377da21f441c|kernel=2.1rc1|init, shell and stopkg
-base|kernel|2.1rc1|359431|727040|1b7f63eea52ca274e2fb88c63d831e2d175056f1d8f7c7efce9113d000801509|base=2.1rc1|the stor kernel
+stor-packages 2 1798739235 about eb706ee71515cdd400bd201557fe144e4afab8b2af435fdc01c4259787fc5ae7 465096
+base|base|2.1rc2|2174062|4761600|976940dde9b4d8bfec56439434ebbdbcc469f31aec7423d953e5395c819deb33|kernel=2.1rc2|init, shell and stopkg
+base|kernel|2.1rc2|359801|727040|ced6d4b03949b37570f167c75a9fc6e4b27b4cd71cbd6c9ed5705f5ae21ae7cd|base=2.1rc2|the stor kernel
 base|limine|9.6.7|250683|522240|f8b379f5eafccbcc8d655f89427faa1d509ef16739c2fe4deeaef1e54e3882e3|-|the boot loader
-desktop|stord|2.1rc1|4554363|6778880|41e0135461c873ff8b2014abcb1ed8df50721cc38c000b87179e6555c8a10c13|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
+desktop|stord|2.1rc2|4554376|6778880|9a026385f670cd17ddba0b388e6b7642cf201af6bf285992b1467b194e9e41ba|xorg|the desktop: windows, files, terminal, editor, settings. Start it with startx
 desktop|xorg|2.1rc1|816365|3532800|facdb38f9dab20feba623b7e744981d1d673524de556f5e2a8a4d83fdf1916bf|-|the X window system: server (TinyX), fonts and startx
 dev|entr|5.7|41209|71680|3faf1f3b0cb7ceb4b48d25c3b7f081886d5010088e272f889553f8a6589f2991|-|runs a command whenever a file changes
 dev|git|2.49.0|3197036|6184960|0fb690a756d08e5243221ce28bedcc02f07e9ffb50b9ae76b20c49357e659a47|curl|keeps every version of your files and works with GitHub and others

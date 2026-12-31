@@ -1,6 +1,6 @@
 # stor-packages: edge
 
-**This is the edge branch, for test versions. Now: stor 2.1 rc1.**
+**This is the edge branch, for test versions. Now: stor 2.1 rc2.**
 
 New in it:
 
@@ -27,7 +27,7 @@ stopkg -up -ins            the same, and install them right away (stor 1.5 and l
 There are two branches:
 
 - **main**: finished versions. Now: **stor 2.0**.
-- **edge**: test versions of the next stor. Now: **stor 2.1 rc1**.
+- **edge**: test versions of the next stor. Now: **stor 2.1 rc2**.
 
 `stopkg -branch edge` and `stopkg -branch main` choose one.
 
